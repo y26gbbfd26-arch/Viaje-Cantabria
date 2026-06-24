@@ -1,0 +1,16 @@
+{
+  "name": "Ruta Cantabria · 9–16 agosto",
+  "short_name": "Ruta Cantabria",
+  "description": "Cuaderno de viaje interactivo: itinerarios, restaurantes, gastos y calendario a medida.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F3F0E6",
+  "theme_color": "#1F4D3A",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruta Cantabria · 9–16 agosto · Cuaderno de viaje</title>
+<meta name="theme-color" content="#1F4D3A">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ruta Cantabria">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F3F0E6;        /* papel de mapa, ligeramente verdoso */
+  --paper-2:#ECE7D7;
+  --ink:#1E2A24;          /* tinta verde-negra */
+  --pine:#1F4D3A;         /* verde Cantabria */
+  --pine-2:#16402F;
+  --sea:#0E7C86;          /* teal mar */
+  --coral:#D8623A;        /* coral / extra premium */
+  --amber:#E0A030;        /* arena / acento cálido */
+  --line:#C9C0A8;         /* hairlines tipo cota */
+  --line-soft:#DBD4BF;
+  --card:#FBF9F2;
+  --good:#2E7D52;
+  --shadow:0 1px 2px rgba(30,42,36,.06),0 8px 24px rgba(30,42,36,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Inter",system-ui,sans-serif;line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+.mono{font-family:"Space Grotesk",monospace}
+.eyebrow{font-family:"Space Grotesk",monospace;text-transform:uppercase;letter-spacing:.18em;font-size:11px;color:var(--sea);font-weight:600}
+
+/* ---------- HERO ---------- */
+header.hero{position:relative;overflow:hidden;background:var(--pine);color:#F3F0E6}
+.topo{position:absolute;inset:0;opacity:.22;pointer-events:none}
+.hero-in{position:relative;padding:46px 0 38px}
+.hero .eyebrow{color:#9BD0C4}
+.hero h1{font-size:clamp(34px,6vw,62px);font-weight:700;letter-spacing:-.01em;margin:.18em 0 .15em;color:#FBF9F2}
+.hero h1 em{font-style:italic;color:var(--amber)}
+.hero .sub{max-width:640px;color:#D6E4DD;font-size:16px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:12px 16px;min-width:118px}
+.stat b{display:block;font-family:"Space Grotesk";font-size:23px;font-weight:700;color:#FBF9F2}
+.stat span{font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;color:#A9C9C0}
+
+/* ---------- NAV ---------- */
+nav.tabs{position:sticky;top:0;z-index:40;background:rgba(243,240,230,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tabs-in{display:flex;gap:4px;overflow-x:auto;padding:8px 0;scrollbar-width:thin}
+.tab{flex:0 0 auto;border:1px solid transparent;background:none;font-family:"Space Grotesk";font-weight:600;font-size:13.5px;color:#5d6760;padding:8px 14px;border-radius:9px;cursor:pointer;white-space:nowrap;transition:.15s}
+.tab:hover{color:var(--ink);background:var(--paper-2)}
+.tab.active{background:var(--pine);color:#FBF9F2}
+
+main{padding:34px 0 80px}
+section.view{display:none;animation:fade .35s ease}
+section.view.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.lead{max-width:720px;margin:0 0 26px;color:#4a544d}
+.section-head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px;flex-wrap:wrap}
+.section-head h2{font-size:clamp(24px,3.4vw,34px)}
+
+/* ---------- OPTION BANNER ---------- */
+.optbanner{border-radius:16px;padding:22px 24px;margin-bottom:24px;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.optbanner .topo{opacity:.16}
+.optbanner .rel{position:relative}
+.optbanner h2{color:#fff;font-size:28px}
+.optbanner p{margin:.4em 0 0;max-width:640px;font-size:14.5px}
+.opt-A{background:linear-gradient(135deg,#0E7C86,#125f6a)}
+.opt-B{background:linear-gradient(135deg,#1F4D3A,#163a2a)}
+.opt-C{background:linear-gradient(135deg,#C26b2f,#9a4f24)}
+.opt-D{background:linear-gradient(135deg,#6b3f8c,#4e2c6a)}
+.equip{padding:12px 18px;border-bottom:1px dashed var(--line);display:flex;gap:12px;align-items:flex-start}
+.equip-tag{flex:0 0 auto;font-family:"Space Grotesk";font-weight:600;font-size:12px;padding:5px 11px;border-radius:20px;background:var(--paper-2);border:1px solid var(--line);color:var(--ink);white-space:nowrap}
+.equip-d{font-size:13.5px;color:#48524c;line-height:1.5}
+.bars{margin-top:14px}
+.bar-item{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px dotted var(--line-soft)}
+.bar-item:last-child{border-bottom:none}
+.bar-n{font-weight:600;font-size:13.5px}
+.bar-meta{font-family:"Space Grotesk";font-size:11px;color:#8a917f}
+.bar-note{font-size:12.5px;color:#5d6760}
+.opt-meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-family:"Space Grotesk";font-size:13px}
+.opt-meta div span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.opt-meta div b{font-size:18px;font-weight:700}
+
+/* ---------- DAY CARD ---------- */
+.day{background:var(--card);border:1px solid var(--line-soft);border-radius:14px;margin-bottom:14px;box-shadow:var(--shadow);overflow:hidden}
+.day-head{display:flex;align-items:flex-start;gap:16px;padding:16px 18px;cursor:pointer}
+.daynum{flex:0 0 auto;width:54px;text-align:center}
+.daynum .d{font-family:"Fraunces";font-size:26px;font-weight:600;line-height:1}
+.daynum .m{font-family:"Space Grotesk";font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:#8a917f}
+.daynum .w{font-family:"Space Grotesk";font-size:11px;color:var(--sea);font-weight:600;margin-top:2px}
+.day-body{flex:1;min-width:0}
+.day-body h3{font-size:18px;margin-bottom:3px}
+.zone{font-family:"Space Grotesk";font-size:11.5px;color:#8a917f;text-transform:uppercase;letter-spacing:.08em}
+.day-desc{font-size:14px;color:#48524c;margin-top:7px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+.badge{font-family:"Space Grotesk";font-size:11px;font-weight:600;padding:3px 9px;border-radius:20px;border:1px solid var(--line);background:var(--paper);color:#5d6760;display:inline-flex;align-items:center;gap:5px}
+.badge.casa{background:#E7F0E9;border-color:#bcd8c4;color:#2E7D52}
+.badge.fuera{background:#FBEEE6;border-color:#eccbb8;color:#C26b2f}
+.badge.pet-ok{background:#E6F2F3;border-color:#b6dadd;color:#0E7C86}
+.badge.pet-casa{background:#F3EBDC;border-color:#dcc89e;color:#9a6a17}
+.day-right{flex:0 0 auto;text-align:right}
+.cost{font-family:"Space Grotesk";font-weight:700;font-size:19px;color:var(--pine)}
+.cost span{display:block;font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8a917f}
+.chev{margin-top:8px;color:#9aa195;font-size:13px;font-family:"Space Grotesk"}
+
+.day-detail{display:none;border-top:1px dashed var(--line);padding:0}
+.day.open .day-detail{display:block}
+.day.open .chev{transform:rotate(180deg)}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+@media(max-width:760px){.detail-grid{grid-template-columns:1fr}}
+.detail-col{padding:16px 18px}
+.detail-col+.detail-col{border-left:1px dashed var(--line)}
+@media(max-width:760px){.detail-col+.detail-col{border-left:none;border-top:1px dashed var(--line)}}
+.detail-col h4{font-family:"Space Grotesk";font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--sea);margin:0 0 10px}
+.why{padding:14px 18px;border-bottom:1px dashed var(--line);font-size:14px;color:#3f4a43;line-height:1.6}
+.why-l{display:block;font-family:"Space Grotesk";font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--amber);margin-bottom:5px;font-weight:600}
+.plan{padding:14px 18px;border-bottom:1px dashed var(--line)}
+.plan-l{display:block;font-family:"Space Grotesk";font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--sea);margin-bottom:10px;font-weight:600}
+.plan-step{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:7px 0;border-bottom:1px dotted var(--line-soft)}
+.plan-step:last-child{border-bottom:none}
+.ps-t{font-family:"Space Grotesk";font-weight:700;font-size:12px;color:var(--pine);padding-top:1px}
+.ps-d{font-size:13.5px;color:#48524c;line-height:1.55}
+@media(max-width:560px){.plan-step{grid-template-columns:1fr;gap:2px}.ps-t{color:var(--sea)}}
+.kv{display:flex;justify-content:space-between;font-size:13.5px;padding:4px 0;border-bottom:1px dotted var(--line-soft)}
+.kv b{font-family:"Space Grotesk"}
+.recos{margin-top:4px}
+.reco{font-size:13px;padding:6px 0;border-bottom:1px dotted var(--line-soft)}
+.reco .rn{font-weight:600}
+.reco .rd{color:#6b746b}
+.chosen{font-size:12.5px;background:var(--paper-2);border:1px dashed var(--line);border-radius:8px;padding:8px 11px;margin-bottom:10px;color:#5d6760}
+.chosen b{color:var(--pine)}
+.rlist{display:flex;flex-direction:column;gap:8px;max-height:340px;overflow-y:auto;padding-right:2px}
+.ropt{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;background:var(--paper);border:1px solid var(--line-soft);border-radius:10px;padding:10px 11px;transition:.12s}
+.ropt.sel{border-color:var(--sea);box-shadow:0 0 0 1px var(--sea) inset;background:#eef6f6}
+.ropt-main{min-width:0}
+.ropt-n{font-weight:600;font-size:14px;line-height:1.3}
+.ropt-meta{font-family:"Space Grotesk";font-size:11px;color:#8a917f;margin:2px 0 5px}
+.ropt-note{font-size:12.5px;color:#5d6760}
+.ropt-act{flex:0 0 auto;display:flex;flex-direction:column;gap:6px;align-items:stretch}
+.btn.tiny{font-size:11.5px;padding:5px 10px;border-radius:7px;text-align:center;white-space:nowrap}
+.maprow{padding:14px 18px;border-top:1px dashed var(--line);background:var(--paper-2)}
+.mapbtns{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.mapframe{width:100%;height:240px;border:1px solid var(--line);border-radius:10px;margin-top:12px;background:#dfe6e0}
+.btn{font-family:"Space Grotesk";font-weight:600;font-size:13px;padding:8px 14px;border-radius:9px;border:1px solid var(--pine);background:var(--pine);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:7px;transition:.15s}
+.btn:hover{background:var(--pine-2)}
+.btn.ghost{background:none;color:var(--pine)}
+.btn.ghost:hover{background:var(--paper)}
+.btn.sea{border-color:var(--sea);background:var(--sea)}
+.btn.sea:hover{background:#0a6a73}
+.maphint{font-size:11.5px;color:#8a917f;margin-top:8px;font-family:"Space Grotesk"}
+
+/* ---------- TABLE / COMMON ---------- */
+.panel{background:var(--card);border:1px solid var(--line-soft);border-radius:14px;box-shadow:var(--shadow);padding:22px 24px;margin-bottom:18px}
+.panel h3{font-size:21px;margin-bottom:4px}
+.panel .ph{font-size:13px;color:#6b746b;margin-bottom:16px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line-soft)}
+th{font-family:"Space Grotesk";font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#8a917f;font-weight:600}
+td.num,th.num{text-align:right;font-family:"Space Grotesk";font-weight:600}
+tr.total td{border-top:2px solid var(--pine);border-bottom:none;font-family:"Space Grotesk";font-weight:700;font-size:15px;color:var(--pine);padding-top:12px}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:8px 0 18px}
+.field label{display:block;font-family:"Space Grotesk";font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#8a917f;margin-bottom:5px}
+.field input{width:100%;font-family:"Space Grotesk";font-weight:600;font-size:15px;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink)}
+.field input:focus{outline:2px solid var(--sea);border-color:var(--sea)}
+.note{font-size:12.5px;color:#7a8278;background:var(--paper-2);border-left:3px solid var(--amber);padding:10px 14px;border-radius:0 8px 8px 0;margin-top:10px}
+
+/* ---------- RESTAURANTS ---------- */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{font-family:"Space Grotesk";font-weight:600;font-size:12.5px;padding:7px 13px;border-radius:20px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:#5d6760}
+.chip.active{background:var(--sea);color:#fff;border-color:var(--sea)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.rcard{background:var(--card);border:1px solid var(--line-soft);border-radius:13px;padding:16px 17px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.rcard.extra{border-color:var(--coral);box-shadow:0 0 0 1px var(--coral) inset,var(--shadow)}
+.rtop{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.rcard h4{font-family:"Fraunces";font-size:17px;font-weight:600;margin:0}
+.rzone{font-family:"Space Grotesk";font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:#8a917f;margin-top:2px}
+.rrate{flex:0 0 auto;text-align:right;font-family:"Space Grotesk"}
+.rrate .rs{font-weight:700;font-size:15px;color:var(--amber)}
+.rrate .rc{font-size:10.5px;color:#8a917f}
+.rprice{font-family:"Space Grotesk";font-weight:700;color:var(--pine);font-size:13px}
+.rnote{font-size:13px;color:#555f57;margin:10px 0 12px;flex:1}
+.rtags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.rtag{font-family:"Space Grotesk";font-size:10.5px;font-weight:600;padding:2px 8px;border-radius:14px;text-transform:uppercase;letter-spacing:.04em}
+.rtag.top{background:#E7F0E9;color:#2E7D52}
+.rtag.value{background:#E6F2F3;color:#0E7C86}
+.rtag.pet{background:#F3EBDC;color:#9a6a17}
+.rtag.extra{background:#FBE6DD;color:var(--coral)}
+
+/* ---------- BUILDER ---------- */
+.builder-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;align-items:start}
+@media(max-width:900px){.builder-grid{grid-template-columns:1fr}}
+.daysel{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.dbtn{font-family:"Space Grotesk";font-weight:600;font-size:13px;padding:8px 12px;border-radius:9px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:#5d6760}
+.dbtn.active{background:var(--pine);color:#fff;border-color:var(--pine)}
+.dbtn.locked{opacity:.55;cursor:not-allowed}
+.daybox{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:14px;min-height:78px;margin-bottom:12px}
+.daybox.cur{border-color:var(--sea);border-style:solid;box-shadow:0 0 0 1px var(--sea) inset}
+.daybox h4{font-family:"Space Grotesk";font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--sea);margin:0 0 8px;display:flex;justify-content:space-between}
+.assigned{display:flex;flex-direction:column;gap:7px}
+.aitem{background:var(--paper);border:1px solid var(--line-soft);border-radius:8px;padding:7px 10px;font-size:13px}
+.aitem-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.aitem-btns{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+.cfgbtn{cursor:pointer;border:1px solid var(--line);background:var(--card);color:#5d6760;font-family:"Space Grotesk";font-weight:600;font-size:11px;padding:3px 8px;border-radius:6px}
+.cfgbtn:hover{border-color:var(--sea);color:var(--sea)}
+.aitem .x{cursor:pointer;color:#b04a2a;font-weight:700;font-family:"Space Grotesk";border:none;background:none;font-size:15px;padding:0 2px}
+.aitem-cfg{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line)}
+.aitem-cfg h4{font-family:"Space Grotesk";font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--sea);margin:0 0 7px}
+.palhint{font-size:11.5px;color:#8a917f;background:var(--paper-2);border-radius:8px;padding:8px 10px;margin-bottom:10px}
+.empty{font-size:12.5px;color:#a39c87;font-style:italic}
+.bcol-pal{position:sticky;top:60px;max-height:calc(100vh - 76px);overflow-y:auto;padding:2px 4px 20px 2px}
+@media(max-width:900px){.bcol-pal{position:static;max-height:none}}
+.palette h4{font-family:"Space Grotesk";font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:#8a917f;margin:16px 0 8px}
+.pchip{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line-soft);border-radius:9px;padding:9px 11px;margin-bottom:6px;cursor:pointer;font-size:13px;transition:.12s}
+.pchip:hover{border-color:var(--sea);background:var(--paper)}
+.pchip .pn{font-weight:600}
+.pchip .pmeta{font-family:"Space Grotesk";font-size:11px;color:#8a917f;margin-top:2px;display:flex;gap:10px;flex-wrap:wrap}
+/* resumen horizontal sticky, no tapa la paleta */
+.summary-bar{position:sticky;top:52px;z-index:30;background:var(--pine);color:#eaf2ee;border-radius:14px;padding:14px 18px;box-shadow:var(--shadow);margin-bottom:18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}
+.sb-stat{display:flex;flex-direction:column;line-height:1.15}
+.sb-stat .l{font-family:"Space Grotesk";font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#A9C9C0}
+.sb-stat .v{font-family:"Space Grotesk";font-weight:700;font-size:17px;color:#fff}
+.sb-sep{width:1px;align-self:stretch;background:rgba(255,255,255,.18)}
+.sb-total{margin-left:auto;display:flex;align-items:baseline;gap:10px;border-left:2px solid var(--amber);padding-left:18px}
+.sb-total .l{font-family:"Space Grotesk";font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#A9C9C0}
+.sb-total .v{font-family:"Space Grotesk";font-weight:700;font-size:26px;color:#fff}
+.sb-total .pp{font-family:"Space Grotesk";font-size:12px;color:#A9C9C0}
+@media(max-width:640px){.sb-total{margin-left:0;border-left:none;border-top:1px solid rgba(255,255,255,.18);padding-left:0;padding-top:8px;width:100%}}
+.bldbtns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.mini{font-family:"Space Grotesk";font-weight:600;font-size:12px;padding:7px 11px;border-radius:8px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:#5d6760}
+.mini:hover{border-color:var(--pine)}
+.mini.pdf{background:var(--pine);color:#fff;border-color:var(--pine)}
+.mini.pdf:hover{background:var(--pine-2)}
+
+/* ---------- PRINT / PDF ---------- */
+#print-area{display:none}
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;color:#000}
+  header.hero,nav.tabs,footer{display:none!important}
+  main{padding:0;max-width:none;width:auto}
+  main>section{display:none!important}
+  #print-area{display:block!important;font-family:"Inter",sans-serif;color:#1E2A24}
+  #print-area h1{font-family:"Fraunces",serif;font-size:24px;margin:0 0 2px}
+  #print-area .psub{color:#555;font-size:12px;margin-bottom:14px}
+  #print-area .pday{border:1px solid #ccc;border-radius:8px;padding:10px 12px;margin-bottom:8px;page-break-inside:avoid}
+  #print-area .pday h3{font-family:"Fraunces",serif;font-size:15px;margin:0 0 3px}
+  #print-area .pmetaline{font-size:11px;color:#555;margin-bottom:4px}
+  #print-area .pcost{float:right;font-weight:700;color:#1F4D3A}
+  #print-area .pplan{font-size:11px;color:#333;margin:3px 0 3px 0;padding-left:8px;border-left:2px solid #ddd}
+  #print-area .pplan div{margin:1px 0}
+  #print-area table{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px}
+  #print-area th,#print-area td{border-bottom:1px solid #ddd;padding:5px 6px;text-align:left}
+  #print-area td.n,#print-area th.n{text-align:right;font-weight:600}
+  #print-area .ptot td{border-top:2px solid #1F4D3A;font-weight:700;color:#1F4D3A}
+  #print-area a{color:#0E7C86;text-decoration:none;word-break:break-all}
+  #print-area .psec{font-family:"Space Grotesk",sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#0E7C86;margin:18px 0 8px;font-weight:600}
+}
+
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:12.5px;color:#8a917f}
+footer a{color:var(--sea)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:#6b746b;margin-bottom:18px}
+.legend span{display:inline-flex;align-items:center;gap:6px;font-family:"Space Grotesk"}
+.dot{width:11px;height:11px;border-radius:50%;display:inline-block}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="topo" viewBox="0 0 1200 360" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="none" stroke="#9BD0C4" stroke-width="1.4">
+      <path d="M0,60 C200,30 420,110 640,70 C860,30 1040,120 1200,80"/>
+      <path d="M0,110 C220,80 430,160 650,118 C870,78 1050,170 1200,128"/>
+      <path d="M0,165 C210,140 440,215 660,170 C880,128 1060,222 1200,180"/>
+      <path d="M0,225 C220,200 430,275 650,228 C880,185 1060,280 1200,240"/>
+      <path d="M0,290 C210,266 450,335 660,290 C880,248 1060,338 1200,300"/>
+    </g>
+  </svg>
+  <div class="wrap hero-in">
+    <div class="eyebrow">Cuaderno de ruta · Cantabria 2026</div>
+    <h1>De Petrer al <em>verde</em></h1>
+    <p class="sub">Una semana con base en Vargas (Puente Viesgo). Tres planes completos, restaurantes de verdad y un calendario que podéis montar a vuestra medida — pensado para 5 personas, 2 perros y 2 coches.</p>
+    <div class="stats">
+      <div class="stat"><b>9–16</b><span>Agosto · 8 días</span></div>
+      <div class="stat"><b>5</b><span>Personas</span></div>
+      <div class="stat"><b>2</b><span>Mascotas</span></div>
+      <div class="stat"><b>2</b><span>Coches</span></div>
+      <div class="stat"><b>~755 km</b><span>Petrer → Vargas</span></div>
+      <div class="stat" id="hero-fuel"><b>~315 €</b><span>Combustible ida+vuelta</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs"><div class="wrap"><div class="tabs-in" id="tabs"></div></div></nav>
+
+<main class="wrap">
+
+  <!-- RESUMEN -->
+  <section class="view active" id="v-resumen">
+    <div class="section-head"><h2>Cómo usar este cuaderno</h2></div>
+    <p class="lead">Cada plan está pensado para que las mascotas os acompañen casi siempre. Marcamos con claridad los pocos momentos en los que conviene dejarlas en casa (cuevas y Cabárceno, sobre todo). Los desayunos y cenas son <b>siempre en casa</b>; sólo se come fuera los días de ruta larga. Abre cualquier día para ver el mapa de la ruta y el enlace directo a Google Maps.</p>
+
+    <div class="legend">
+      <span><i class="dot" style="background:#2E7D52"></i> Comida en casa</span>
+      <span><i class="dot" style="background:#C26b2f"></i> Comida fuera</span>
+      <span><i class="dot" style="background:#0E7C86"></i> Mascotas OK</span>
+      <span><i class="dot" style="background:#9a6a17"></i> Mascotas en casa</span>
+      <span><i class="dot" style="background:#D8623A"></i> Restaurante "extra" (algo más de presupuesto)</span>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-bottom:8px">
+      <div class="panel" style="margin:0">
+        <div class="eyebrow">Opción A</div>
+        <h3 style="margin:.2em 0">Costa Verde y villas con encanto</h3>
+        <p style="font-size:13.5px;color:#555f57">Santander, Santillana, Comillas, San Vicente, Santoña. Pueblos marineros y playas. El plan más "postal".</p>
+      </div>
+      <div class="panel" style="margin:0">
+        <div class="eyebrow">Opción B</div>
+        <h3 style="margin:.2em 0">Picos, valles y naturaleza</h3>
+        <p style="font-size:13.5px;color:#555f57">Potes, Fuente Dé, valle del Pas, secuoyas, Bárcena Mayor. El plan más perruno: montaña y senderos.</p>
+      </div>
+      <div class="panel" style="margin:0">
+        <div class="eyebrow">Opción C</div>
+        <h3 style="margin:.2em 0">Patrimonio, relax y sabores</h3>
+        <p style="font-size:13.5px;color:#555f57">Cuevas, Gaudí, Altamira, balneario y más tiempo en casa. Ritmo tranquilo, ideal con perros.</p>
+      </div>
+      <div class="panel" style="margin:0">
+        <div class="eyebrow">Opción D</div>
+        <h3 style="margin:.2em 0">Tardes y cenas fuera</h3>
+        <p style="font-size:13.5px;color:#555f57">El plan más social, pensado para adultos: atardeceres, tapeo y cena fuera volviendo a una hora razonable. Las cenas, sin perros (se quedan en casa).</p>
+      </div>
+    </div>
+    <div class="note">Los precios de actividades, restaurantes y combustible son <b>estimaciones de planificación</b> (tarifas adulto, agosto). Confírmalas al reservar. Las valoraciones de los restaurantes son de Google y pueden variar. Ve a <b>Gastos comunes</b> para ajustar el precio del combustible y verlo recalculado en todo el cuaderno.</div>
+  </section>
+
+  <!-- OPCIONES A/B/C se inyectan -->
+  <section class="view" id="v-A"></section>
+  <section class="view" id="v-B"></section>
+  <section class="view" id="v-C"></section>
+  <section class="view" id="v-D"></section>
+
+  <!-- MI CALENDARIO -->
+  <section class="view" id="v-builder">
+    <div class="section-head"><h2>Mi calendario a medida</h2></div>
+    <p class="lead">Combina actividades de los tres planes. Elige un día (10–15 son editables; la ida y la vuelta están fijadas), añade actividades desde la columna de opciones y verás el gasto y las comidas recalcularse arriba. Cuando lo tengas, expórtalo a PDF para compartirlo.</p>
+    <div class="bldbtns">
+      <button class="mini" onclick="loadOpt('A')">Cargar Opción A</button>
+      <button class="mini" onclick="loadOpt('B')">Cargar Opción B</button>
+      <button class="mini" onclick="loadOpt('C')">Cargar Opción C</button>
+      <button class="mini" onclick="clearBuilder()">Vaciar días 10–15</button>
+      <button class="mini pdf" onclick="exportPDF()">⬇ Exportar planning (PDF)</button>
+    </div>
+    <div class="summary-bar" id="summary"></div>
+    <div class="builder-grid">
+      <div class="bcol-cal">
+        <div class="daysel" id="daysel"></div>
+        <div id="dayboxes"></div>
+      </div>
+      <div class="bcol-pal">
+        <div class="palette" id="palette"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÁREA DE IMPRESIÓN / PDF -->
+  <div id="print-area"></div>
+
+
+  <!-- RESTAURANTES -->
+  <section class="view" id="v-rest">
+    <div class="section-head"><h2>Dónde comer</h2></div>
+    <p class="lead">Selección de sitios con muchas reseñas y notas altas, de precio contenido y huyendo de la trampa turística. En naranja, los "extra": merecen la pena aunque suban algo del presupuesto. La mayoría de terrazas en Cantabria admiten perros, pero confírmalo al reservar.</p>
+    <div class="filters" id="rfilters"></div>
+    <div class="rgrid" id="rgrid"></div>
+  </section>
+
+  <!-- GASTOS COMUNES -->
+  <section class="view" id="v-comunes">
+    <div class="section-head"><h2>Gastos comunes a los 3 planes</h2></div>
+    <p class="lead">Lo que vais a gastar sí o sí, elija el plan que elija. El cálculo de combustible es interactivo: cambia los valores y se actualiza aquí y en cada día del cuaderno.</p>
+
+    <div class="panel">
+      <h3>Calculadora de combustible · 2 coches</h3>
+      <p class="ph">308 diésel (11 años) + 3008 gasolina (1 año). Ajusta consumos y precios a tu realidad.</p>
+      <div class="calc-grid">
+        <div class="field"><label>Precio diésel €/L</label><input id="i-pd" type="number" step="0.01" value="1.45"></div>
+        <div class="field"><label>Precio gasolina €/L</label><input id="i-pg" type="number" step="0.01" value="1.60"></div>
+        <div class="field"><label>Consumo 308 (L/100km)</label><input id="i-c308" type="number" step="0.1" value="6.0"></div>
+        <div class="field"><label>Consumo 3008 (L/100km)</label><input id="i-c3008" type="number" step="0.1" value="7.5"></div>
+        <div class="field"><label>Km por trayecto (Petrer↔Vargas)</label><input id="i-km" type="number" step="5" value="755"></div>
+      </div>
+      <table id="fuel-table"></table>
+      <div class="note">Ruta por autovías <b>sin peajes</b> (A-31 / A-3 / A-1 / A-67). El AP-68/AP-1 sólo si quisierais ganar algún minuto: opcional y no necesario.</div>
+    </div>
+
+    <div class="panel">
+      <h3>Resto de gastos compartidos</h3>
+      <p class="ph">Estimación para 7 noches, 5 personas y 2 perros.</p>
+      <table id="common-table"></table>
+      <div class="note">Incluye el <b>alojamiento (1.550 €)</b> y el combustible del viaje. La compra cubre <b>7 desayunos y 7 cenas en casa</b> más las comidas que decidáis hacer en Vargas. Las conservas de Santoña, sobaos y orujo son opcionales (recuerdos). El total se reparte también <b>por persona</b>.</div>
+    </div>
+
+    <div class="panel">
+      <h3>Plan de paradas · día de ida (9 ago) y vuelta (16 ago)</h3>
+      <p class="ph">Salida sugerida 07:00. Con perros conviene parar cada ~2 h para estirar y darles agua.</p>
+      <table id="stops-table"></table>
+      <div class="mapbtns" style="margin-top:14px">
+        <a class="btn sea" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Petrer,Alicante&destination=Vargas,Puente+Viesgo,Cantabria&waypoints=Bonete,Albacete%7CAranda+de+Duero,Burgos">↗ Ver ruta completa Petrer → Vargas</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer><div class="wrap">
+  Cuaderno de viaje generado para uso personal · Cantabria, 9–16 agosto 2026. Valoraciones y datos de locales vía Google (pueden cambiar). Mapas enlazados a Google Maps. Precios orientativos: confirma siempre al reservar.
+</div></footer>
+
+<script>
+/* ============ DATOS ============ */
+const ORIGIN = "Vargas, Puente Viesgo, Cantabria";
+const PERSONAS = 5;
+const PP_REST = 18;   // €/persona menú del día en excursión
+const PP_ROAD = 11;   // €/persona comida rápida en carretera
+
+let fuel = {pd:1.45, pg:1.60, c308:6.0, c3008:7.5, km:755};
+function perKm(){ return (fuel.c308/100*fuel.pd) + (fuel.c3008/100*fuel.pg); }
+
+function dirLink(origin, dest, via){
+  let u = "https://www.google.com/maps/dir/?api=1&origin="+encodeURIComponent(origin)+"&destination="+encodeURIComponent(dest);
+  if(via) u += "&waypoints="+encodeURIComponent(via);
+  return u;
+}
+function embedSrc(origin, dest, via){
+  let daddr = via ? (via.split("|").join(" to:")+" to:"+dest) : dest;
+  return "https://maps.google.com/maps?saddr="+encodeURIComponent(origin)+"&daddr="+encodeURIComponent(daddr)+"&output=embed";
+}
+function dayOrigin(d){ return d.origin || ORIGIN; }
+function originLabel(d){ return d.origin ? d.origin.split(",")[0] : "la casa (Vargas)"; }
+function attr(s){ return (s||"").replace(/"/g,"&quot;"); }
+// Devuelve origen/destino/paradas. Las excursiones son un bucle: salen y vuelven a Vargas.
+function routeParts(d){
+  if(d.road) return {o:dayOrigin(d), dest:d.dest, via:d.via||""};
+  let stops=[];
+  if(d.via) stops=stops.concat(d.via.split("|"));
+  stops.push(d.dest);
+  return {o:ORIGIN, dest:ORIGIN, via:stops.join("|")}; // Vargas -> ... -> Vargas
+}
+function routeLabel(d){
+  if(d.road) return "Ruta "+originLabel(d)+" → "+d.dest.split(",")[0];
+  return "Ruta circular desde y hasta Vargas (ida y vuelta)";
+}
+const PLACE = {cerca:"Puente Viesgo y alrededores",santander:"Santander",santillana:"Santillana del Mar",comillas:"Comillas",sanvicente:"San Vicente de la Barquera",potes:"Potes / Liébana",lierganes:"Liérganes",santona:"Santoña",ason:"Valle del Asón",barcena:"Bárcena Mayor / Saja"};
+let chosenRest = {};
+let chosenExtras = {};   // por actividad: array de ids de extra seleccionados
+
+/* Catálogo de actividades extra. pp = €/persona. pet:"casa" = hay que dejar a los perros en casa
+   (transporte específico, museo o actividad no apta). def:true = recomendada (preseleccionada). */
+const EXTRAS = {
+  ex_castillo:{name:"Cuevas de El Castillo (visita guiada)",pp:3.5,pet:"casa",def:true,
+    desc:"Una de las cuevas con más arte rupestre de Europa, a 3 km de casa. Visita guiada de ~45 min; al ser cueva no admite perros."},
+  ex_monte_castillo:{name:"Subida a pie al Monte Castillo",pp:0,pet:"ok",def:false,
+    desc:"Sendero hasta el mirador sobre el valle del Pas. Gratis y perfecto para ir con los perros."},
+  ex_balneario:{name:"Circuito termal · Balneario de Puente Viesgo",pp:25,pet:"casa",def:false,
+    desc:"Piscinas termales y chorros en el gran balneario del pueblo. Solo adultos/interior, sin mascotas."},
+  ex_botin:{name:"Centro Botín (exposiciones)",pp:8,pet:"casa",def:true,
+    desc:"El centro de arte de Renzo Piano sobre la bahía. El paseo exterior es libre; entrar a las salas deja fuera a los perros."},
+  ex_magdalena_tren:{name:"Trenecito de la Magdalena",pp:3,pet:"casa",def:false,
+    desc:"Tren turístico que recorre la península y su pequeño parque. Al ser transporte, los perros se quedan."},
+  ex_palacio_magd:{name:"Palacio de la Magdalena (visita guiada)",pp:3,pet:"casa",def:false,
+    desc:"Interior del palacio real de verano. Visita guiada; no apta para mascotas."},
+  ex_altamira:{name:"Museo de Altamira (Neocueva)",pp:3,pet:"casa",def:true,
+    desc:"Réplica fiel de la cueva original (la auténtica no se visita). Museo cerrado, sin perros. Gratis sáb. tarde y domingos."},
+  ex_colegiata:{name:"Colegiata de Santa Juliana",pp:3,pet:"casa",def:false,
+    desc:"Joya románica de Santillana. Interior, sin mascotas; el casco medieval sí es paseable con ellas."},
+  ex_zoo:{name:"Zoo de Santillana del Mar",pp:18,pet:"casa",def:false,
+    desc:"Parque zoológico a las afueras. No admite perros; alternativa a Altamira si vais con niños."},
+  ex_capricho:{name:"El Capricho de Gaudí (interior)",pp:7,pet:"casa",def:true,
+    desc:"La casa de juventud de Gaudí, una delicia modernista. Por dentro no entran perros; los jardines sí."},
+  ex_sobrellano:{name:"Palacio de Sobrellano (visita)",pp:5,pet:"casa",def:false,
+    desc:"Palacio neogótico de los marqueses de Comillas. Visita guiada de interior."},
+  ex_castillorey:{name:"Castillo del Rey (San Vicente)",pp:2,pet:"casa",def:false,
+    desc:"Fortaleza medieval con vistas a la ría. El recinto/interior no admite perros."},
+  ex_barco_sv:{name:"Paseo en barco por la ría",pp:12,pet:"casa",def:false,
+    desc:"Pequeña travesía por las marismas de Oyambre. Al ir en barco, los perros se quedan."},
+  ex_conservera:{name:"Visita a conservera de anchoas + cata",pp:5,pet:"casa",def:true,
+    desc:"Cómo se hace la anchoa de Santoña, con degustación. Visita de interior; tienda para llevar recuerdos."},
+  ex_faro_barco:{name:"Barco al Faro del Caballo",pp:12,pet:"casa",def:false,
+    desc:"Travesía al espectacular faro al pie del monte Buciero. Embarcación: sin mascotas."},
+  ex_santotoribio:{name:"Monasterio de Santo Toribio (Lignum Crucis)",pp:0,pet:"casa",def:false,
+    desc:"Custodia el mayor trozo de la Cruz. Entrada gratis; al ser templo/visita interior, mejor sin perros."},
+  ex_teleferico:{name:"Teleférico de Fuente Dé",pp:19,pet:"casa",def:true,
+    desc:"Sube 753 m en 4 min hasta el Mirador del Cable (1.823 m). Por norma de la cabina, los perros se quedan; arriba hay rutas, pero subir es lo que deja fuera a las mascotas."},
+  ex_cabarceno:{name:"Entrada a Cabárceno",pp:30,pet:"casa",def:true,
+    desc:"Fauna en semilibertad en 750 ha. Se recorre en coche, pero por el calor de agosto no es plan para dejar perros dentro: se quedan en casa."},
+  ex_telecabina:{name:"Telecabina de Cabárceno",pp:6,pet:"casa",def:false,
+    desc:"Vistas aéreas del parque. Complemento a la entrada; transporte, sin mascotas."},
+};
+function extraCost(e){ return Math.round(e.pp*PERSONAS); }
+
+/* Equipamiento por día. k: calle | deporte | playa | especial */
+const EQUIP = {
+  a10:{k:"calle",d:"Ropa de calle y calzado cómodo para mucho andar; una capa fina para la brisa de la bahía."},
+  a11:{k:"calle",d:"Calzado cómodo para empedrado y cuestas; gafas de sol y una capa ligera."},
+  a12:{k:"playa",d:"Bañador, toalla y chanclas además de ropa de calle; protección solar para la playa de Merón."},
+  a13:{k:"deporte",d:"Ropa cómoda y calzado cerrado para el Monte Castillo; si entráis a la cueva, una capa fina (dentro hay ~14 °C)."},
+  a14:{k:"playa",d:"Bañador y toalla para Berria y calzado cómodo; gorra y agua, en las marismas pega el sol."},
+  a15:{k:"calle",d:"Ropa de calle y calzado cómodo; bañador por si aprovecháis piscina o río por la mañana."},
+  b10:{k:"calle",d:"Ropa de calle y calzado cómodo; gorra, agua y protección solar (mucho rato al sol entre recintos)."},
+  b11:{k:"deporte",d:"Calzado cómodo de andar y una capa ligera; a la sombra del desfiladero refresca."},
+  b12:{k:"deporte",d:"Ropa de montaña, calzado de trekking, cortavientos y agua; arriba (1.823 m) refresca aunque sea agosto."},
+  b13:{k:"deporte",d:"Ropa cómoda y calzado cerrado para caminar entre prados; repelente de insectos."},
+  b14:{k:"deporte",d:"Calzado cerrado para el bosque y la senda fluvial; repelente de mosquitos y capa fina por la humedad."},
+  b15:{k:"deporte",d:"Calzado cómodo para los miradores y una capa de abrigo ligera; carretera de curvas."},
+  c10:{k:"especial",d:"Ropa cómoda para el paseo; si vais al balneario, bañador, chanclas y gorro de baño; capa fina para la cueva."},
+  c11:{k:"calle",d:"Ropa de calle y calzado cómodo; una capa ligera para la bahía."},
+  c12:{k:"calle",d:"Calzado cómodo para el empedrado; capa fina para el museo (interior climatizado)."},
+  c13:{k:"playa",d:"Lo que apetezca: bañador para piscina o río y ropa cómoda; calzado de paseo para el atardecer."},
+  c14:{k:"calle",d:"Calzado cómodo y gafas de sol; capa ligera frente al mar."},
+  c15:{k:"calle",d:"Ropa de calle y bolsa o carro para la compra; calzado cómodo para Liérganes."},
+  d10:{k:"especial",d:"De día, ropa de calle; para la cena en Cañadío, algo más arreglado (smart casual) y una chaqueta fina para la noche."},
+  d11:{k:"especial",d:"Calzado cómodo para el empedrado de día y un punto más arreglado para la cena."},
+  d12:{k:"especial",d:"Ropa de calle de día; smart casual para la cena marinera y capa fina para la brisa."},
+  d13:{k:"calle",d:"Ropa cómoda de día con los perros; para la cena, cerca de casa, basta un informal-arreglado."},
+  d14:{k:"especial",d:"Calzado cómodo para el pueblo y algo más arreglado para la cena; chaqueta ligera para la noche de valle."},
+  d15:{k:"especial",d:"Smart casual para la cena de despedida y una chaqueta fina para la noche."},
+};
+const EQUIP_LABEL={calle:"👕 Ropa de calle",deporte:"🥾 Ropa de deporte / montaña",playa:"🩳 Playa / baño",especial:"✨ Smart casual / especial"};
+
+/* Bares típicos por zona (para una caña, vermut, pinchos o copa). Datos Google. */
+const BARS = {
+  cerca:[
+    {n:"Bar Puente Viesgo",r:5.0,rc:91,note:"Tapas y raciones muy bien hechas, admite perros. Lo nuevo del pueblo."},
+    {n:"Bar Cafetería La Estela",z:"Vargas",r:4.5,rc:336,note:"Bar de pueblo con terraza, cañas, vinos y buen ambiente local los domingos."},
+  ],
+  santander:[
+    {n:"Cañadío",r:4.3,rc:7094,note:"Referencia del tapeo santanderino en la plaza de Cañadío: tortilla y tarta de queso de culto."},
+    {n:"Casa Lita",r:4.3,rc:8018,note:"Pinchos en el Paseo de Pereda, toda una institución. Mejor fuera de horas punta."},
+    {n:"Casa Ajero",r:4.3,rc:2018,note:"Vinos y pinchos a buen precio, animado y nada turístico, junto a Cañadío."},
+    {n:"Bodega Cigaleña",r:4.3,rc:1786,note:"Bodega-museo del vino con una carta enorme; para los que disfrutan del vino."},
+  ],
+  santillana:[
+    {n:"La Tienda",r:4.3,rc:477,note:"Bar con encanto fuera del eje turístico: cañas bien tiradas y albóndigas memorables."},
+    {n:"Bar Santi",r:4.3,rc:155,note:"Tranquilo, con terraza al sol de la tarde y precios majos para lo que es Santillana."},
+  ],
+  comillas:[
+    {n:"La Moto",r:4.4,rc:529,note:"Copas y mojitos con menta fresca, música en vivo los findes. El sitio de la noche en Comillas."},
+    {n:"La Terrazuca",r:4.1,rc:1092,note:"Terraza con vistas al casco: rabas, sardinas y vermut al atardecer."},
+  ],
+  sanvicente:[
+    {n:"Sherezade Bar de Copas",r:4.7,rc:525,note:"El bar de copas más simpático del pueblo, en plena calle de marcha."},
+    {n:"El Rincón de Gladys",r:4.7,rc:31,note:"El mejor vermut de la zona, cerca de la playa de Merón; te lo ponen hasta para llevar."},
+  ],
+  potes:[
+    {n:"Raíces Restobar",r:4.9,rc:40,note:"Gastropub en la plaza, creativo y muy bien valorado para una copa con picoteo."},
+    {n:"La Soldrería",r:4.7,rc:3730,note:"Patio entre parras para vinos y cócteles (también cena). No reservan."},
+  ],
+  lierganes:[
+    {n:"El Ojo del Ábrego",r:4.5,rc:1672,note:"Para probar la cerveza artesana local Dougall's en su jardín."},
+    {n:"La Cabaña de Liérganes",r:4.5,rc:89,note:"Bar de pueblo acogedor, ideal para una caña con tapa antes de pasear."},
+  ],
+  santona:[
+    {n:"Don Vino",r:4.2,rc:999,note:"Vinos (gran Albariño) y pintxos creativos, pulpo incluido, en el centro."},
+    {n:"Bar Peralvillo",r:4.1,rc:1283,note:"Tapas y pinchos en buen ambiente, dueños majos y precios contenidos."},
+  ],
+};
+function barsFor(d){ let out=[]; (d.places||[]).forEach(z=>{ if(BARS[z]) out=out.concat(BARS[z].map(b=>({...b,zone:PLACE[z]}))); }); return out; }
+function barQuery(b){ return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(b.n+" "+(b.z||b.zone||"")+" Cantabria"); }
+
+/* Actividades — id, día, título, zona, desc, pet:ok|casa, meal:fuera|casa,
+   act:€actividad+parking grupo, kmRT:km ida+vuelta, dest, via, recos:[ids restaurante] */
+const TRAVEL_OUT = {id:"ida",title:"Viaje Petrer → Vargas",zone:"Día de ruta · ~7 h 30 + paradas",
+  desc:"Salida 07:00. Café y paseo de perros sobre la 1ª hora y media; comida en Aranda de Duero (~5 h). Llegada a Vargas a media tarde, primera cena en casa.",
+  pet:"ok",meal:"fuera",road:true,act:0,kmRT:0,origin:"Petrer, Alicante",dest:"Vargas, Puente Viesgo, Cantabria",via:"Bonete, Albacete|Aranda de Duero, Burgos",places:[]};
+const TRAVEL_BACK = {id:"vuelta",title:"Viaje Vargas → Petrer",zone:"Día de ruta · ~7 h 30 + paradas",
+  desc:"Desayuno en casa y carretera. Mismas paradas en sentido inverso; comida ligera de camino y cena ya en casa, en Petrer.",
+  pet:"ok",meal:"fuera",road:true,act:0,kmRT:0,origin:"Vargas, Puente Viesgo, Cantabria",dest:"Petrer, Alicante",via:"Aranda de Duero, Burgos|Bonete, Albacete",places:[]};
+
+const A = [
+  {id:"a10",day:10,title:"Santander a fondo",zone:"Capital · Sardinero · Magdalena",
+   plan:[{t:"Mañana",d:"Aparcáis cerca de los Jardines de Pereda y paseáis la bahía hasta el Centro Botín y el Palacete del Embarcadero; subida a la Catedral y la animada calle del Medio."},{t:"Mediodía",d:"Comida de menú en el centro (El Figón o Bodega Fuente Dé), lleno de gente local."},{t:"Tarde",d:"En coche o bus a la península de la Magdalena (perros por los jardines) y, si queda fuelle, El Sardinero y el faro de Cabo Mayor al atardecer."},{t:"Práctico",d:"Aparcamiento de pago en el centro. El Centro Botín y el interior del palacio dejan a los perros fuera; el resto del día va con ellos."}],
+   desc:"La gran bahía, el paseo marítimo, el Sardinero y los jardines de la Magdalena. La parte de pasear es ideal con perros; el arte del Centro Botín es la opción de interior.",
+   why:"Santander es una capital marinera muy disfrutable a pie: el paseo de la bahía, los Jardines de Pereda, el Centro Botín y la península de la Magdalena se enlazan andando, casi todo al aire libre y con los perros sueltos por las zonas verdes. Es el día con más ‘ciudad’ del viaje y el mejor para una comida de menú en un sitio con solera.",
+   meal:"fuera",parking:8,kmRT:56,dest:"Santander, Cantabria",places:["santander"],extras:["ex_botin","ex_magdalena_tren","ex_palacio_magd"]},
+  {id:"a11",day:11,title:"Santillana del Mar + Comillas",zone:"Villa medieval · Modernismo",
+   plan:[{t:"Mañana",d:"Santillana del Mar a primera hora, antes de los autobuses: la Colegiata, la Plaza Mayor y callejear el empedrado con los perros. Quien quiera, Museo de Altamira al lado."},{t:"Mediodía",d:"Comida en Santillana fuera del bullicio (Conde o El Bisonte Rojo)."},{t:"Tarde",d:"20 min hasta Comillas: jardines de El Capricho de Gaudí, exterior de la Universidad Pontificia y miradores al mar."},{t:"Práctico",d:"Dos cascos muy paseables con perros; solo el museo y los interiores piden dejarlos fuera o turnaros."}],
+   desc:"Dos villas en un día: el casco empedrado de Santillana y el modernismo de Comillas. Callejear con los perros es lo mejor; museos y el interior de El Capricho son opcionales.",
+   why:"Santillana del Mar es de los conjuntos medievales mejor conservados de España: empedrado, colegiata románica y casonas blasonadas, todo paseable con perros. A 20 min, Comillas suma el modernismo (El Capricho de Gaudí, la Universidad Pontificia, Sobrellano) y miradores al Cantábrico. Mucho que ver sin prisa y dos cascos hechos para andar.",
+   meal:"fuera",parking:10,kmRT:96,dest:"Comillas, Cantabria",via:"Santillana del Mar, Cantabria",places:["santillana","comillas"],extras:["ex_altamira","ex_colegiata","ex_capricho","ex_sobrellano"]},
+  {id:"a12",day:12,title:"San Vicente de la Barquera",zone:"Pueblo marinero · Playa",
+   plan:[{t:"Mañana",d:"Paseo por el puerto pesquero y subida al casco alto hasta la iglesia de Santa María de los Ángeles; la foto clásica del puente de la Maza con los Picos al fondo."},{t:"Mediodía",d:"Pescado y marisco sin pretensiones (Sunset con vistas, La Brasa entre locales)."},{t:"Tarde",d:"Playa de Merón o El Tostadero; buscáis el tramo donde se permiten perros y cerráis con el atardecer sobre la ría."},{t:"Práctico",d:"~50 min de ida. El Castillo del Rey y el paseo en barco son extras de interior/transporte (sin perros)."}],
+   desc:"Pueblo marinero de postal con los Picos al fondo: puente de la Maza, casco y playa. Día muy perruno; el castillo y el paseo en barco son los extras de interior/transporte.",
+   why:"San Vicente regala una de las estampas más bonitas del norte: el largo puente de la Maza sobre la ría con los Picos de Europa nevados al fondo. Se pasea estupendamente con perros por el puerto y el casco, y la playa de Merón es amplia (buscad el tramo donde se permiten). Buen día para marisco sencillo y atardecer junto al agua.",
+   meal:"fuera",parking:6,kmRT:124,dest:"San Vicente de la Barquera, Cantabria",places:["sanvicente"],extras:["ex_castillorey","ex_barco_sv"]},
+  {id:"a13",day:13,title:"Puente Viesgo y su entorno",zone:"Junto a casa · día ideal para perros",
+   plan:[{t:"Mañana",d:"Si añadís las Cuevas de El Castillo, turno de mañana (conviene reservar): los perros se quedan en casa esas ~2 h, que está a 3 km."},{t:"Mediodía",d:"Comida tranquila en casa, sin prisas."},{t:"Tarde",d:"Con los perros: paseo junto al río Pas y subida a pie al Monte Castillo, o un rato por el pueblo y el entorno del balneario."},{t:"Práctico",d:"Día sin apenas coche (todo a 3-5 km). El más relajado para recargar a mitad de semana."}],
+   desc:"Día tranquilo en el entorno de casa: paseos junto al Pas, subida al Monte Castillo y pueblo. Plan perfecto para los perros. La visita a las Cuevas de El Castillo es el extra (sin mascotas).",
+   why:"El entorno de Vargas y Puente Viesgo es, en sí mismo, el mejor plan para los perros: senderos junto al río Pas, la subida a pie al Monte Castillo y un pueblo tranquilo, todo a un paso de casa y sin coger el coche apenas. Si os apetece cultura, las Cuevas de El Castillo (a 3 km) son de las más impresionantes de Europa, aunque para entrar los perros se quedan en casa un par de horas.",
+   dogIdeal:true,meal:"casa",parking:0,kmRT:6,dest:"Cuevas de El Castillo, Puente Viesgo",places:["cerca"],extras:["ex_castillo","ex_monte_castillo","ex_balneario"]},
+  {id:"a14",day:14,title:"Santoña y las anchoas",zone:"Marismas · Playa de Berria",
+   plan:[{t:"Mañana",d:"Carretera (~55 min) y paseo por el puerto y las marismas; visita a una conservera con cata (los perros esperan fuera ese ratito)."},{t:"Mediodía",d:"Anchoas y tapeo: La Anchoateca (admite perros) o Taberna de Alberto."},{t:"Tarde",d:"Playa de Berria, muy amplia, o sendero al faro del Caballo desde el mirador. Laredo y su Puebla Vieja quedan de paso a la vuelta."},{t:"Práctico",d:"Día de más kilómetros; llevad agua para los perros y parad a estirar."}],
+   desc:"Capital de la anchoa: marismas, monte Buciero y la playa de Berria, todo paseable con perros. La visita a una conservera con cata es el extra (interior).",
+   why:"Santoña vive del mar y se nota: marismas protegidas, el monte Buciero y la enorme playa de Berria, ideales para caminar con los perros. El alma del pueblo son las anchoas, y visitar una conservera con cata es una experiencia muy del lugar (y para llevaros las mejores latas a casa). Laredo, con su Puebla Vieja y su playa kilométrica, queda de paso.",
+   meal:"fuera",parking:6,kmRT:160,dest:"Santoña, Cantabria",places:["santona"],extras:["ex_conservera","ex_faro_barco"]},
+  {id:"a15",day:15,title:"Liérganes + valle",zone:"Pueblo más bonito · río Miera",
+   plan:[{t:"Mañana",d:"Mañana relajada en casa: piscina o río, sin madrugar."},{t:"Mediodía",d:"Comida en casa para cerrar la semana con calma."},{t:"Tarde",d:"Liérganes (~35 min): el puente del Mayorazgo sobre el Miera, las casonas montañesas y la leyenda del Hombre Pez, paseando con los perros."},{t:"Práctico",d:"Día corto y apto para perros de principio a fin."}],
+   desc:"Uno de los pueblos más bonitos de España: puente del s. XVI, casonas y la leyenda del Hombre Pez. Día relajado y totalmente apto para perros; comida en casa.",
+   why:"Liérganes es de los conjuntos más bonitos de Cantabria: el puente del Mayorazgo sobre el Miera, las casonas montañesas y la famosa leyenda del Hombre Pez. Se recorre tranquilamente con los perros y combina bien con un paseo por el valle. Día corto para cerrar la semana sin prisa, comiendo en casa.",
+   meal:"casa",parking:6,kmRT:70,dest:"Liérganes, Cantabria",places:["lierganes"],extras:[]},
+];
+
+const B = [
+  {id:"b10",day:10,title:"Cabárceno y su valle",zone:"Naturaleza · fauna en semilibertad",
+   plan:[{t:"Mañana",d:"Entrada a Cabárceno temprano (los perros se quedan en casa): recorréis en coche los recintos de osos, elefantes, jirafas y demás, parando en los miradores."},{t:"Mediodía",d:"Comida dentro del parque o ya de vuelta cerca de casa (El Fresno, La Unión)."},{t:"Tarde",d:"Regreso y tarde de descanso con los perros por el entorno de Vargas."},{t:"Práctico",d:"~30 min por trayecto. En agosto NO dejéis a los perros en el coche: por eso este día se quedan en casa."}],
+   desc:"El gran parque de fauna en semilibertad. El entorno se pasea con perros, pero entrar al parque (en coche, con calor) es el extra que deja a las mascotas en casa.",
+   why:"Cabárceno es uno de los parques de naturaleza más espectaculares de Europa: 750 ha de antigua mina reconvertida donde osos, elefantes, jirafas o leones viven en grandes recintos que se recorren en coche. Es un planazo, sobre todo con niños. El matiz: en agosto no es plan dejar a los perros en el coche, así que ese día se quedan cómodos en casa.",
+   meal:"fuera",parking:0,kmRT:50,dest:"Parque de la Naturaleza de Cabárceno, Obregón",places:["cerca","lierganes"],extras:["ex_cabarceno","ex_telecabina"]},
+  {id:"b11",day:11,title:"Potes y la Liébana",zone:"Desfiladero de La Hermida · Picos",
+   plan:[{t:"Mañana",d:"Salida temprano y subida por el desfiladero de La Hermida, el cañón más largo de España, con paradas para fotos hasta llegar a Potes."},{t:"Mediodía",d:"Comida en Potes (La Barrica con vistas al río, El Bodegón más económico)."},{t:"Tarde",d:"Casco medieval, torre del Infantado y puentes; opcional el monasterio de Santo Toribio. Vuelta con luz por el desfiladero."},{t:"Práctico",d:"Día largo (~2 h por sentido) pero muy perruno; solo el monasterio pide dejar a los perros fuera."}],
+   desc:"El desfiladero de La Hermida hasta Potes: casco medieval, puentes y la comarca de la Liébana. Día largo y perfecto para perros. El monasterio de Santo Toribio es el extra.",
+   why:"La subida por el desfiladero de La Hermida, el cañón más largo de España, ya merece el viaje. Potes es un casco medieval precioso entre montañas, con puentes de piedra y mucho ambiente, todo paseable con perros. Alrededor, la Liébana ofrece miradores y, para quien quiera, el monasterio de Santo Toribio, que guarda el mayor fragmento conservado de la Cruz.",
+   meal:"fuera",parking:6,kmRT:230,dest:"Potes, Cantabria",via:"Desfiladero de La Hermida, Cantabria",places:["potes"],extras:["ex_santotoribio"]},
+  {id:"b12",day:12,title:"Fuente Dé y los Picos",zone:"Picos de Europa · Mirador del Cable",
+   plan:[{t:"Mañana",d:"Conducir hasta Fuente Dé; quien suba coge el teleférico al Mirador del Cable (1.823 m) y hace una ruta corta y panorámica arriba."},{t:"Mediodía",d:"Comida en el valle o en Potes de camino (Asador Llorente, Bodega Aguilar)."},{t:"Tarde",d:"Mientras unos suben, otros pasean con los perros por los prados y senderos del valle. Regreso por la tarde."},{t:"Práctico",d:"El día con más kilómetros (~2 h por sentido). La cabina del teleférico no admite perros: turnaos."}],
+   desc:"Alta montaña en Picos de Europa. Los valles y senderos de abajo son aptos para perros; subir en el teleférico al Mirador del Cable es el extra (transporte, sin mascotas).",
+   why:"Fuente Dé es la puerta a la alta montaña de los Picos de Europa. El teleférico sube en 4 minutos hasta los 1.823 m del Mirador del Cable, desde donde salen rutas con vistas sobrecogedoras. La subida en cabina es lo que deja fuera a los perros; abajo, los prados y senderos del valle son un buen plan para ellos mientras se turnan en subir.",
+   meal:"fuera",parking:6,kmRT:276,dest:"Teleférico de Fuente Dé, Cantabria",places:["potes"],extras:["ex_teleferico"]},
+  {id:"b13",day:13,title:"Valle del Pas",zone:"Vega de Pas · sobaos y quesada",
+   plan:[{t:"Mañana",d:"Ruta de miradores pasiegos (el del Puerto de la Braguía es espectacular) y paseo entre cabañas y praderas con los perros."},{t:"Mediodía",d:"Picnic en el valle o comida en casa, sin complicaciones."},{t:"Tarde",d:"Compra de sobaos y quesada pasiega de origen y tarde tranquila."},{t:"Práctico",d:"Día corto, al aire libre y totalmente apto para perros; pocos kilómetros."}],
+   desc:"Paisaje pasiego de cabañas y praderas, miradores y la cuna del sobao y la quesada. Día corto, al aire libre y totalmente apto para perros; comida en casa.",
+   why:"Los Valles Pasiegos son la Cantabria más auténtica: laderas verdes salpicadas de cabañas, vacas y miradores como el de la Braguía. Es la cuna del sobao y la quesada pasiega, así que toca comprar de origen. Un día tranquilo, al aire libre y muy cómodo con los perros, sin grandes desplazamientos.",
+   dogIdeal:true,meal:"casa",parking:0,kmRT:80,dest:"Vega de Pas, Cantabria",places:["cerca"],extras:[]},
+  {id:"b14",day:14,title:"Secuoyas + Bárcena Mayor",zone:"Saja-Besaya · pueblo más antiguo",
+   plan:[{t:"Mañana",d:"Paseo por el Bosque de Secuoyas de Monte Cabezón: un bosque de gigantes con sombra, ideal para los perros."},{t:"Mediodía",d:"Comida en Bárcena Mayor (Mesón Río Argoza) o de paso en Cabezón de la Sal (La Riojana)."},{t:"Tarde",d:"Bárcena Mayor a pie, el pueblo más antiguo de Cantabria, y un tramo de senda fluvial del Saja si apetece."},{t:"Práctico",d:"Se aparca a la entrada de Bárcena (~2 €); pueblo peatonal, muy cómodo con perros."}],
+   desc:"Paseo entre secuoyas centenarias y visita a Bárcena Mayor, el pueblo más antiguo de Cantabria, en pleno parque natural. Día de naturaleza, muy perruno.",
+   why:"El Bosque de Secuoyas de Monte Cabezón es un rincón mágico: un bosque de gigantes plantado hace casi un siglo, perfecto para un paseo a la sombra con los perros. Cerca, Bárcena Mayor es el pueblo más antiguo y uno de los más bonitos de Cantabria, de piedra y madera, dentro del Parque Natural Saja-Besaya. Naturaleza y pueblo en un mismo día.",
+   meal:"fuera",parking:4,kmRT:120,dest:"Bárcena Mayor, Cantabria",via:"Bosque de Secuoyas, Cabezón de la Sal",places:["barcena"],extras:[]},
+  {id:"b15",day:15,title:"Valle y cascada del Asón",zone:"Mirador del Asón · cascada",
+   plan:[{t:"Mañana",d:"Hacia el este al valle del Asón; mirador del nacimiento del río con la espectacular cascada en cola de caballo y paseo por el entorno."},{t:"Mediodía",d:"Comida temprana en la zona (Asador Anjana) o vuelta a casa a comer."},{t:"Tarde",d:"Regreso pronto; tarde de descanso y cena en casa."},{t:"Práctico",d:"Carretera de montaña con curvas: tranquilos si algún perro se marea. Día al aire libre y apto para ellos."}],
+   desc:"Al este: el nacimiento del río Asón con su cola de caballo y los miradores del valle. Día al aire libre, apto para perros; vuelta pronto para comer en casa.",
+   why:"El valle del Asón cierra la semana con naturaleza tranquila: el nacimiento del río se despeña en una espectacular cascada en ‘cola de caballo’ visible desde el mirador, y los pueblos del valle conservan mucho sabor. Un día de aire libre y paseo perfectamente compatible con los perros, volviendo pronto para comer en casa.",
+   meal:"casa",parking:0,kmRT:130,dest:"Mirador del Asón, Cantabria",places:["ason"],extras:[]},
+];
+
+const C = [
+  {id:"c10",day:10,title:"Puente Viesgo y balneario",zone:"Junto a casa · arranque suave",
+   plan:[{t:"Mañana",d:"Arranque suave con los perros por el entorno: río Pas, senderos y subida al Monte Castillo."},{t:"Mediodía",d:"Comida en casa, sin prisas."},{t:"Tarde",d:"Opcional y al lado de casa: las Cuevas de El Castillo o un circuito termal en el balneario histórico del pueblo."},{t:"Práctico",d:"Casi sin coche. Cuevas y balneario son de interior: los perros se quedan cómodos en casa, a un paso."}],
+   desc:"Arranque tranquilo en el entorno de casa: pueblo, río y Monte Castillo, ideal para perros. Las Cuevas de El Castillo y el circuito termal son los extras de interior.",
+   why:"Empezar suave y cerca: el entorno de Puente Viesgo es un planazo para los perros (río Pas, senderos, la subida al Monte Castillo). Si apetece, dos joyas de interior: las Cuevas de El Castillo, con arte rupestre de primer nivel, y el circuito termal del histórico balneario para relajarse. Para ambos, los perros se quedan cómodos en casa, que está al lado.",
+   dogIdeal:true,meal:"casa",parking:0,kmRT:6,dest:"Cuevas de El Castillo, Puente Viesgo",places:["cerca"],extras:["ex_castillo","ex_monte_castillo","ex_balneario"]},
+  {id:"c11",day:11,title:"Santander cultural",zone:"Centro Botín · Magdalena · Mercado",
+   plan:[{t:"Mañana",d:"Bahía y Jardines de Pereda, y para los amantes del arte, el Centro Botín de Renzo Piano."},{t:"Mediodía",d:"Comida de menú en el centro (El Figón)."},{t:"Tarde",d:"Península de la Magdalena (perros por los jardines) y vermut en el Mercado del Este."},{t:"Práctico",d:"Casi todo al aire libre y con perros; solo el museo y el trenecito turístico piden dejarlos un rato."}],
+   desc:"La capital con calma: bahía, Magdalena y Mercado del Este, todo paseable con perros. El arte del Centro Botín y el trenecito son los extras.",
+   why:"Una jornada de capital sin agobios: pasear la bahía y la península de la Magdalena, picar algo en el Mercado del Este y, para los amantes del arte, entrar al Centro Botín. La mayor parte es al aire libre y con perros; solo el museo y el trenecito turístico piden dejarlos un rato.",
+   meal:"fuera",parking:8,kmRT:56,dest:"Centro Botín, Santander",places:["santander"],extras:["ex_botin","ex_magdalena_tren"]},
+  {id:"c12",day:12,title:"Santillana + Altamira",zone:"Villa medieval · neocueva",
+   plan:[{t:"Mañana",d:"Museo de Altamira (la Neocueva, réplica fiel) a primera hora; los perros se quedan en casa o os turnáis."},{t:"Mediodía",d:"Comida en Santillana fuera del bullicio (Conde, El Bisonte Rojo)."},{t:"Tarde",d:"Casco medieval de Santillana con los perros: Plaza Mayor, empedrado y, opcional, la Colegiata."},{t:"Práctico",d:"Museo y pueblo están a 1,5 km. El casco es muy paseable; el museo y la colegiata son de interior."}],
+   desc:"La villa medieval de Santillana, paseable con perros, y la Neocueva de Altamira (réplica). El museo es el extra que deja a las mascotas en casa.",
+   why:"Santillana del Mar combina un casco medieval de cuento (perfecto para callejear con los perros) con el Museo de Altamira a las afueras, donde una réplica exacta —la ‘Neocueva’— permite ver las pinturas que la cueva original ya no muestra al público. Para el museo (y la colegiata), los perros se quedan o os turnáis; el pueblo lo disfrutáis con ellos.",
+   meal:"fuera",parking:10,kmRT:62,dest:"Museo de Altamira, Santillana del Mar",via:"Santillana del Mar, Cantabria",places:["santillana"],extras:["ex_altamira","ex_colegiata","ex_zoo"]},
+  {id:"c13",day:13,title:"Día de relax total",zone:"Casa · río · Puente Viesgo",
+   plan:[{t:"Mañana",d:"Sin coche: piscina o río, leer, y nada de planes."},{t:"Mediodía",d:"Comida en casa."},{t:"Tarde",d:"Paseo por Puente Viesgo y el Monte Castillo con los perros al atardecer."},{t:"Práctico",d:"El respiro de mitad de semana; de los días que más disfrutan las mascotas."}],
+   desc:"Sin coche: piscina o río, comida en casa y paseo por Puente Viesgo con los perros al atardecer. El día para no hacer nada, hecho a su medida.",
+   why:"Un día para frenar: nada de coche, mañana de piscina o de río, comida tranquila en casa y, al caer la tarde, un paseo por Puente Viesgo con los perros. En un viaje con dos coches y rutas largas, este respiro a mitad de semana se agradece mucho, y es de los días que más disfrutan las mascotas.",
+   dogIdeal:true,meal:"casa",parking:0,kmRT:6,dest:"Puente Viesgo, Cantabria",places:["cerca"],extras:["ex_monte_castillo"]},
+  {id:"c14",day:14,title:"Comillas modernista",zone:"El Capricho de Gaudí · Sobrellano",
+   plan:[{t:"Mañana",d:"El Capricho de Gaudí (los jardines se visitan con perros; el interior es el extra) y exterior de la Universidad Pontificia."},{t:"Mediodía",d:"Comida marinera (El Carel, Adolfo)."},{t:"Tarde",d:"Palacio de Sobrellano y paseo por la villa hasta un mirador sobre el Cantábrico."},{t:"Práctico",d:"Villa muy paseable; solo los interiores de los edificios dejan a los perros fuera."}],
+   desc:"Villa del modernismo: El Capricho de Gaudí, la Universidad Pontificia y Sobrellano. Muy paseable con perros; los interiores son los extras.",
+   why:"Comillas es modernismo frente al mar: El Capricho de Gaudí, una de sus obras más juguetonas, la imponente Universidad Pontificia y el palacio de Sobrellano. La villa se pasea de maravilla con los perros y los jardines de El Capricho son visitables con ellos; entrar al interior de los edificios es lo que pide dejarlos fuera.",
+   meal:"fuera",parking:8,kmRT:96,dest:"El Capricho de Gaudí, Comillas",places:["comillas"],extras:["ex_capricho","ex_sobrellano"]},
+  {id:"c15",day:15,title:"Mercado + Liérganes",zone:"Compras · pueblo con encanto",
+   plan:[{t:"Mañana",d:"Mercado y compras para llevaros sabores a casa: conservas, quesucos y sobaos."},{t:"Mediodía",d:"Comida en casa."},{t:"Tarde",d:"Liérganes con los perros: el puente, las casonas y la ribera del Miera, sin prisa."},{t:"Práctico",d:"Cierre tranquilo de la semana, todo apto para mascotas."}],
+   desc:"Mañana de mercado y compras (conservas, quesucos) y tarde tranquila en Liérganes, paseando con los perros. Comida en casa para cerrar la semana.",
+   why:"Cierre relajado: una mañana de mercado para llevaros sabores a casa (conservas, quesucos, sobaos) y la tarde en Liérganes, uno de los pueblos más bonitos de Cantabria, paseando con los perros entre casonas y junto al Miera. Sin actividades de interior, todo apto para las mascotas.",
+   meal:"casa",parking:6,kmRT:70,dest:"Liérganes, Cantabria",places:["lierganes"],extras:[]},
+];
+
+const D = [
+  {id:"d10",day:10,title:"Santander de noche",zone:"Atardecer en el Sardinero · tapeo en Cañadío",
+   desc:"Atardecer en el Sardinero y la bahía y, tras dejar a los perros en casa, tapeo y cena por la plaza de Cañadío. Vuelta en ~30 min.",
+   plan:[{t:"Tarde",d:"Sobre las 18-19 h, paseo por el Sardinero y la bahía con la mejor luz; con los perros, que luego se quedan en casa para la cena."},{t:"Cena",d:"Tapeo y cena por la plaza de Cañadío (Cañadío, Casa Ajero, Casa Lita), el epicentro gastro de la ciudad."},{t:"Copa",d:"Si el cuerpo pide, una última en la zona antes de volver."},{t:"Práctico",d:"~30 min de vuelta a Vargas; dejáis a los perros en casa antes de salir a cenar."}],
+   why:"Santander al atardecer es un planazo muy de los 30-40: paseo marítimo, ambientazo en la plaza de Cañadío y un tapeo de pinchos y vino que es de lo mejor del norte. Cenáis fuera con calma y volvéis a Vargas en media hora, así que los perros pasan en casa solo la franja de la cena.",
+   meal:"casa",dinner:"fuera",parking:8,kmRT:56,dest:"Plaza de Cañadío, Santander",places:["santander"],extras:[]},
+  {id:"d11",day:11,title:"Santillana al anochecer",zone:"Villa medieval · cena con encanto",
+   desc:"La villa medieval al caer la tarde, casi sin gente, y cena con encanto en el casco. Cerca y de vuelta pronto.",
+   plan:[{t:"Tarde",d:"La villa medieval se queda casi vacía al caer la tarde: el mejor momento para callejear el empedrado con los perros sin agobios."},{t:"Cena",d:"Cena con encanto en el casco (Gran Duque para algo especial, o Conde más contenido)."},{t:"Práctico",d:"~30 min de vuelta. Dejáis a los perros en casa antes de la cena."}],
+   why:"Santillana del Mar de día está llena, pero al atardecer recupera su magia medieval. Es un marco precioso para cenar tranquilos. Volvéis pronto y cerca, perfecto para una velada sin prisas.",
+   meal:"casa",dinner:"fuera",parking:8,kmRT:60,dest:"Santillana del Mar, Cantabria",places:["santillana"],extras:[]},
+  {id:"d12",day:12,title:"Atardecer y cena en Comillas",zone:"Modernismo · cena marinera",
+   desc:"Paseo modernista por Comillas al atardecer, cena marinera y, si apetece, copa con música. Vuelta a hora prudente.",
+   plan:[{t:"Tarde",d:"Paseo por Comillas con los jardines de El Capricho y miradores al Cantábrico; el interior de El Capricho es opcional."},{t:"Cena",d:"Cena marinera (El Carel, Adolfo) y, para copa, La Moto con sus mojitos y música."},{t:"Práctico",d:"~40 min de vuelta; salida de la cena a hora prudente para no trasnochar al volante."}],
+   why:"Comillas combina modernismo, mar y una noche animada (La Moto es un clásico). Buen plan para una tarde-noche de adultos con cena marinera y copa, volviendo a una hora razonable.",
+   meal:"casa",dinner:"fuera",parking:8,kmRT:96,dest:"Comillas, Cantabria",places:["comillas"],extras:["ex_capricho"]},
+  {id:"d13",day:13,title:"Cena cerquita de casa",zone:"Puente Viesgo · sin coger casi el coche",
+   desc:"Día con los perros por el entorno de Vargas y cena a cinco minutos de casa, sin apenas coger el coche.",
+   plan:[{t:"Tarde",d:"Día con los perros por el entorno de Vargas (río, Monte Castillo) sin prisas."},{t:"Cena",d:"Cena a 5 minutos de casa (La Unión, El Marqués) o picoteo en el Bar Puente Viesgo."},{t:"Práctico",d:"La cena más cómoda: prácticamente sin coche y de vuelta enseguida."}],
+   why:"Una noche para cenar fuera sin renunciar a la comodidad: a cinco minutos de casa hay sitios muy resultones. Ideal para un día tranquilo en el que apetece salir a cenar pero no conducir.",
+   meal:"casa",dinner:"fuera",parking:0,kmRT:8,dest:"Puente Viesgo, Cantabria",places:["cerca"],extras:["ex_castillo","ex_balneario"]},
+  {id:"d14",day:14,title:"Liérganes al atardecer",zone:"Pueblo con encanto · cena y cerveza local",
+   desc:"Liérganes con la luz de la tarde y cena en el pueblo con cerveza artesana local. A ~35 min de casa.",
+   plan:[{t:"Tarde",d:"Paseo por Liérganes con los perros: el puente, las casonas y la ribera del Miera con la luz de la tarde."},{t:"Cena",d:"Cena en el pueblo (El Ojo del Ábrego, con cerveza artesana Dougall's; Casa Luisa admite perros)."},{t:"Práctico",d:"~35 min de vuelta; noche de valle, llevad chaqueta fina."}],
+   why:"Liérganes, uno de los pueblos más bonitos de Cantabria, es un marco precioso para una cena tranquila con cerveza artesana local. Cerca de casa y de ambiente relajado.",
+   meal:"casa",dinner:"fuera",parking:6,kmRT:70,dest:"Liérganes, Cantabria",places:["lierganes"],extras:[]},
+  {id:"d15",day:15,title:"Cena de despedida en Santander",zone:"Última noche · gastro y vistas",
+   desc:"Última tarde libre y cena de despedida en Santander, algo especial, volviendo pronto porque al día siguiente toca carretera.",
+   plan:[{t:"Tarde",d:"Última tarde a vuestro aire (bahía, Mercado del Este, compras) con los perros."},{t:"Cena",d:"Cena de despedida algo especial (Posada del Mar para marisco; o tapeo fino en Cañadío)."},{t:"Práctico",d:"~30 min de vuelta. Cierre del viaje sin madrugón al día siguiente (la vuelta es el 16)."}],
+   why:"Cerrar la semana con una cena especial en la capital: marisco o un buen tapeo, ambiente y vistas. Una despedida a la altura, volviendo pronto porque al día siguiente toca carretera.",
+   meal:"casa",dinner:"fuera",parking:8,kmRT:56,dest:"Santander, Cantabria",places:["santander"],extras:[]},
+];
+
+const OPTIONS = {
+  A:{cls:"opt-A",name:"Costa Verde y villas con encanto",
+     blurb:"El plan más fotogénico: capital, villas marineras, modernismo y playa. Bastante carretera hacia la costa, así que se come fuera 4 días de los 6 centrales.",days:A},
+  B:{cls:"opt-B",name:"Picos, valles y naturaleza",
+     blurb:"Montaña y senderos: lo más perruno de los tres. Incluye los dos días más largos (Liébana y Fuente Dé) y rincones de naturaleza pura.",days:B},
+  C:{cls:"opt-C",name:"Patrimonio, relax y sabores",
+     blurb:"Ritmo pausado, más tiempo en casa y cultura sin prisas. El plan más cómodo con perros y el que menos kilómetros hace.",days:C},
+  D:{cls:"opt-D",name:"Tardes y cenas fuera",
+     blurb:"El plan más social, pensado para gente de 30-40: atardeceres, tapeo y cena fuera cada noche, siempre cerca para volver a una hora razonable. Las cenas son sin perros: se quedan cómodos en casa esa franja.",days:D},
+};
+
+/* Restaurantes (datos Google) */
+const REST = [
+  {id:"union",zk:"cerca",n:"Restaurante La Unión",z:"Puente Viesgo (junto a casa)",r:4.5,rc:3700,p:"€",pet:true,tags:["value"],
+   note:"Menú ~16 € de cocina local, raciones enormes. La mejor relación calidad-precio a 5 min de casa."},
+  {id:"marques",zk:"cerca",n:"El Marqués",z:"Puente Viesgo",r:4.4,rc:1955,p:"€€",pet:false,tags:[],
+   note:"Junto al río, pescado del día y ambiente animado. Cómodo para una comida cerca de casa."},
+  {id:"fresno",zk:"cerca",n:"Asador El Fresno",z:"Vega (10 min)",r:4.6,rc:362,p:"€",pet:true,tags:["value","pet"],
+   note:"Menú ~16,50 €, casero, terraza pet-friendly. Solo efectivo o Bizum. Un acierto local poco conocido."},
+  {id:"riberapas",zk:"cerca",n:"Posada Asador Ribera del Pas",z:"Iruz (5 min)",r:4.2,rc:159,p:"€€",pet:true,tags:["pet"],
+   note:"Asador con cordero al horno y finca cerrada; admiten perros. Muy próximo a la casa."},
+  {id:"figon",zk:"santander",n:"El Figón",z:"Santander",r:4.7,rc:1904,p:"€",pet:false,tags:["top","value"],
+   note:"Menú del día sobre 15–18 € con bebida. Lleno de gente local, servicio encantador. Top calidad-precio en la capital."},
+  {id:"fuentede",zk:"santander",n:"Bodega Fuente Dé",z:"Santander",r:4.5,rc:4620,p:"€",pet:false,tags:["value"],
+   note:"Tradicional y sin pretensiones: picón con anchoas, raciones generosas, ambiente vivo. Reserva."},
+  {id:"chumarru",zk:"santander",n:"El Chumarru",z:"Santander",r:4.5,rc:994,p:"€",pet:false,tags:["value"],
+   note:"Casa de comidas escondida en un barrio. Cocido lebaniego y guisos caseros, baratísimo. Solo comidas."},
+  {id:"ventana",zk:"santander",n:"La Ventana",z:"Santander (Monte)",r:4.6,rc:3930,p:"€€",pet:false,tags:[],
+   note:"Famoso por sus rabas y su terraza. Cierra los lunes. Algo apartado del centro pero merece."},
+  {id:"radio",zk:"santander",n:"Taberna La Radio",z:"Santander",r:4.4,rc:4203,p:"€€",pet:false,tags:[],
+   note:"Marisco y pescado muy fresco a precio razonable, lejos del centro. Reserva recomendable."},
+  {id:"posadamar",zk:"santander",n:"Restaurante Posada del Mar",z:"Santander",r:4.6,rc:1395,p:"€€€",pet:false,tags:["extra"],
+   note:"EXTRA: pescado y marisco de primera en buena zona. Para un capricho marinero en la capital."},
+  {id:"conde",zk:"santillana",n:"Conde Restaurante",z:"Santillana del Mar",r:4.4,rc:1482,p:"€€",pet:false,tags:["value"],
+   note:"Menú ~17–21 €, casero y abundante (carrilleras, alubias), apartado del bullicio turístico."},
+  {id:"bisonte",zk:"santillana",n:"El Bisonte Rojo",z:"Santillana del Mar",r:4.5,rc:2741,p:"€",pet:false,tags:["value"],
+   note:"Cocido montañés y cachopo, con zona verde para relajarse lejos de las multitudes del casco."},
+  {id:"granduque",zk:"santillana",n:"Restaurante Gran Duque",z:"Santillana del Mar",r:4.7,rc:2158,p:"€€",pp:29,pet:false,tags:["top"],
+   note:"Menú del día ~29 €, ejecución sobresaliente. Pequeño: reserva. Sube algo de presupuesto pero compensa."},
+  {id:"santuca",zk:"santillana",n:"La Nueva Santuca",z:"Arroyo (Santillana)",r:4.8,rc:674,p:"€€€",pet:false,tags:["extra"],
+   note:"EXTRA: chuletón y carnes maduradas en pleno campo. Joya escondida, de las mejor valoradas de la zona."},
+  {id:"carel",zk:"comillas",n:"Restaurante El Carel",z:"Comillas",r:4.5,rc:1376,p:"€",pet:false,tags:["top","value"],
+   note:"El mejor de Comillas para muchos: costillar ibérico y cochinillo melosos. Conviene reservar."},
+  {id:"adolfo",zk:"comillas",n:"Adolfo",z:"Comillas",r:4.6,rc:1686,p:"€€",pet:false,tags:[],
+   note:"Marisquería familiar: chipirones encebollados, almejas y arroces. Producto fresco y justo de precio."},
+  {id:"gurea",zk:"comillas",n:"Restaurante Gurea",z:"Comillas",r:4.7,rc:1597,p:"€€",pet:false,tags:["top"],
+   note:"Cachopo y cocido montañés muy bien resueltos, con opciones sin gluten. Servicio atento."},
+  {id:"sunset",zk:"sanvicente",n:"Sunset Gastronomía",z:"San Vicente de la Barquera",r:4.8,rc:294,p:"€€",pet:false,tags:["top","value"],
+   note:"Casero, vistas a la playa y precios majos. Hamburguesas y poke muy ricos. Ideal para atardecer."},
+  {id:"brasa",zk:"sanvicente",n:"Restaurante La Brasa",z:"San Vicente de la Barquera",r:4.2,rc:1789,p:"€",pet:false,tags:["value"],
+   note:"Carne a la piedra que te haces en la mesa, menú ~18 €. Lleno de gente local, buena relación."},
+  {id:"ostreria",zk:"sanvicente",n:"La Ostrería San Vicente",z:"San Vicente de la Barquera",r:4.5,rc:2172,p:"€€",pet:false,tags:[],
+   note:"Ostras y marisco con terraza y vistas espectaculares a la ría. Para un aperitivo memorable."},
+  {id:"bodegonSV",zk:"sanvicente",n:"El Bodegón",z:"San Vicente de la Barquera",r:4.4,rc:3780,p:"€€",pet:false,tags:[],
+   note:"Clásico de pescado y marisco en los soportales. Muchísimas reseñas; pide producto fresco del día."},
+  {id:"barrica",zk:"potes",n:"La Barrica de Potes",z:"Potes / Liébana",r:4.8,rc:2215,p:"€€",pet:false,tags:["top"],
+   note:"De lo mejor valorado de la zona: terraza junto al río con vistas a Potes. Pequeño, reserva sí o sí."},
+  {id:"llorente",zk:"potes",n:"Asador Llorente",z:"Potes / Liébana",r:4.7,rc:2517,p:"€€",pet:false,tags:["top"],
+   note:"Carne a la brasa y raciones enormes. Ambiente rústico, servicio joven y atento. Un fijo en Potes."},
+  {id:"soldreria",zk:"potes",n:"La Soldrería",z:"Potes / Liébana",r:4.7,rc:3730,p:"€",pet:false,tags:["value"],
+   note:"Cocina creativa con patio entre parras. No reservan (orden de llegada) y van pronto a las 20 h."},
+  {id:"bodegonP",zk:"potes",n:"El Bodegón",z:"Potes / Liébana",r:4.6,rc:2249,p:"€",pet:false,tags:["value"],
+   note:"Fabada, cocido lebaniego y vinos locales muy económicos. Trato cercano, comida de valle de verdad."},
+  {id:"aguilar",zk:"potes",n:"Asador Bodega Aguilar",z:"Potes / Liébana",r:4.6,rc:1220,p:"€€",pet:false,tags:[],
+   note:"Cachopo, entrecot y una quesada cremosa de las buenas, con vistas al río. Bodega propia."},
+  {id:"cabanaL",zk:"lierganes",n:"La Cabaña de Liérganes",z:"Liérganes",r:4.5,rc:88,p:"€",pet:false,tags:["value"],
+   note:"Menú ~15 € muy generoso y trato exquisito del dueño. Pocas reseñas pero todas entusiastas."},
+  {id:"casaluisa",zk:"lierganes",n:"Casa Luisa",z:"Liérganes",r:4.6,rc:137,p:"€€",pet:true,tags:["pet"],
+   note:"Carnes y hamburguesas caseras; admiten perros dentro y los tratan como a un cliente más."},
+  {id:"ojoabrego",zk:"lierganes",n:"El Ojo del Ábrego",z:"Liérganes",r:4.5,rc:1672,p:"€€",pet:false,tags:[],
+   note:"Chuletón a la perfección, cerveza local Dougall's y jardín. Reserva para terraza."},
+  {id:"anchoateca",zk:"santona",n:"La Anchoateca",z:"Santoña",r:4.4,rc:1199,p:"€€",pet:true,tags:["pet"],
+   note:"Templo de la anchoa: muchas variedades para comparar, queso y vino. Admiten perros. Sin servicio de mesa."},
+  {id:"alberto",zk:"santona",n:"Taberna de Alberto",z:"Santoña",r:4.3,rc:1458,p:"€",pet:false,tags:["value"],
+   note:"Anchoa, queso, bonito y verduras frescas a buen precio. Latas para llevar. Tapeo de barra de verdad."},
+  {id:"cincon",zk:"santona",n:"5Ñ de Santoña",z:"Santoña · tienda/visita",r:4.8,rc:541,p:"€€",pet:false,tags:[],
+   note:"No es restaurante: visita a conservera con cata y tienda. Perfecto para comprar anchoas de recuerdo."},
+  {id:"anjana",zk:"ason",n:"Asador Anjana",z:"Valle de Ruesga (Asón)",r:4.6,rc:464,p:"€",pet:false,tags:["value"],
+   note:"Cocido montañés, cecina y cordero al horno cerca del Mirador del Asón. Postres caseros notables."},
+  {id:"argoza",zk:"barcena",n:"Mesón Río Argoza",z:"Bárcena Mayor",r:4.6,rc:1838,p:"€€",pet:false,tags:["top"],
+   note:"Cocina tradicional junto al río en el pueblo más bonito del Saja. Cocido montañés y caza. Cierra martes."},
+  {id:"elpuente",zk:"barcena",n:"Restaurante El Puente",z:"Bárcena Mayor",r:4.4,rc:1826,p:"€€",pet:false,tags:["value"],
+   note:"Menú casero y carta amplia con varios precios, terraza junto al río. Para todos los bolsillos."},
+  {id:"montanesa",zk:"barcena",n:"Restaurante La Montañesa",z:"Los Tojos (Saja)",r:4.6,rc:504,p:"€",pet:false,tags:["value"],
+   note:"Terraza con vistas al valle, alubias con venado y postres caseros. Carta corta pero todo rico."},
+  {id:"riojana",zk:"barcena",n:"La Riojana",z:"Cabezón de la Sal",r:4.4,rc:2019,p:"€",pet:false,tags:["value"],
+   note:"De paso hacia las secuoyas: menú del día muy resultón, cocina inventiva y precios razonables. Prueba la torrija."},
+];
+function restById(id){return REST.find(r=>r.id===id);}
+function restQuery(r){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(r.n+" "+r.z+" Cantabria");}
+
+/* ============ CÁLCULO POR DÍA ============ */
+function dayExtrasSel(d){ // ids de extras seleccionados para el día
+  if(chosenExtras[d.id]) return chosenExtras[d.id];
+  return (d.extras||[]).filter(id=>EXTRAS[id] && EXTRAS[id].def);
+}
+function dayEntrada(d){ return dayExtrasSel(d).reduce((s,id)=>s+extraCost(EXTRAS[id]),0); }
+function dayParking(d){ return d.parking||0; }
+const PP_BY_LEVEL={"€":16,"€€":26,"€€€":42};
+function restPP(r){ return r.pp || PP_BY_LEVEL[r.p] || PP_REST; }
+function ppForDay(d){ const id=chosenRest[d.id]; if(id){const r=restById(id); if(r) return restPP(r);} return PP_REST; }
+function mealsOutCount(d){ if(d.road) return 0; let n=0; if(d.meal==="fuera")n++; if(d.dinner==="fuera")n++; return n; }
+function mealOutLabel(d){ const p=[]; if(d.meal==="fuera")p.push("comida"); if(d.dinner==="fuera")p.push("cena"); return p.join(" y "); }
+function dayLunchCost(d){ // coste de comidas/cenas fuera del día
+  if(d.road) return PERSONAS*PP_ROAD;
+  return mealsOutCount(d)*PERSONAS*ppForDay(d);
+}
+function dayFuel(d){ return Math.round(d.kmRT * perKm()); }
+function dayTotal(d){ return dayFuel(d) + dayEntrada(d) + dayParking(d) + dayLunchCost(d); }
+function dayDinnerOut(d){ return d.dinner==="fuera" && !d.road; }
+function dayPet(d){ // mascotas efectivas: a casa si algún extra elegido no es apto
+  return dayExtrasSel(d).some(id=>EXTRAS[id] && EXTRAS[id].pet==="casa") ? "casa" : "ok";
+}
+// init: fija extras por defecto en todas las actividades
+function initExtras(){ [...A,...B,...C,...D].forEach(d=>{ if(!chosenExtras[d.id]) chosenExtras[d.id]=(d.extras||[]).filter(id=>EXTRAS[id]&&EXTRAS[id].def); }); }
+
+/* ============ RENDER OPCIONES ============ */
+let currentView="resumen";
+function petBadge(d){
+  const eff = d.road ? "ok" : dayPet(d);
+  if(eff==="casa") return '<span class="badge pet-casa">🐾 Con la actividad marcada, perros en casa</span>';
+  if(d.dogIdeal) return '<span class="badge pet-ok">🐾 Día ideal para perros</span>';
+  return '<span class="badge pet-ok">🐾 Mascotas OK</span>';
+}
+function mealBadges(d){
+  let html="";
+  if(d.id==="ida") html+='<span class="badge">☕ Desayuno en Petrer</span>';
+  else html+='<span class="badge casa">☕ Desayuno casa</span>';
+  if(d.meal==="fuera") html+='<span class="badge fuera">🍽️ '+(d.road?'Comida de ruta':'Comida fuera')+'</span>';
+  else html+='<span class="badge casa">🍽️ Comida casa</span>';
+  if(d.id==="vuelta") html+='<span class="badge">🌙 Cena en Petrer</span>';
+  else if(d.dinner==="fuera") html+='<span class="badge fuera">🌙 Cena fuera · perros en casa</span>';
+  else html+='<span class="badge casa">🌙 Cena casa</span>';
+  return html;
+}
+const WD={9:"Sáb",10:"Dom",11:"Lun",12:"Mar",13:"Mié",14:"Jue",15:"Vie",16:"Sáb"};
+
+function dayNumHTML(n){return '<div class="daynum"><div class="d">'+n+'</div><div class="m">AGO</div><div class="w">'+WD[n]+'</div></div>';}
+function mapRow(d, extraHint){
+  const rp=routeParts(d);
+  return '<div class="maprow"><div class="mapbtns">'+
+    '<button class="btn ghost mapbtn" data-o="'+attr(rp.o)+'" data-d="'+attr(rp.dest)+'" data-v="'+attr(rp.via)+'" onclick="toggleMap(this)">🗺️ Ver mapa de la ruta</button>'+
+    '<a class="btn" target="_blank" rel="noopener" href="'+dirLink(rp.o,rp.dest,rp.via)+'">↗ Abrir en Google Maps</a>'+
+    '</div><div class="mapholder"></div>'+
+    '<div class="maphint">'+routeLabel(d)+(extraHint?'. '+extraHint:'')+'. Si el mapa no carga aquí, abre el enlace de Google Maps.</div></div>';
+}
+function restRow(d,r){
+  const sel=chosenRest[d.id]===r.id;
+  const flags=(r.tags.includes('extra')?' <span class="rtag extra">extra</span>':'')+(r.pet?' <span class="rtag pet">🐾</span>':'')+(r.tags.includes('top')?' <span class="rtag top">recomendado</span>':'');
+  return '<div class="ropt'+(sel?' sel':'')+'">'+
+    '<div class="ropt-main"><div class="ropt-n">'+r.n+flags+'</div>'+
+      '<div class="ropt-meta">★ '+r.r+' · '+r.rc.toLocaleString("es-ES")+' reseñas · '+r.p+' · '+r.z+'</div>'+
+      '<div class="ropt-note">'+r.note+'</div></div>'+
+    '<div class="ropt-act">'+
+      '<a class="btn ghost tiny" target="_blank" rel="noopener" href="'+restQuery(r)+'">↗ Maps</a>'+
+      '<button class="btn tiny'+(sel?' sea':'')+'" onclick="selectRest(\''+d.id+'\',\''+r.id+'\')">'+(sel?'✓ Elegido':'Elegir')+'</button>'+
+    '</div></div>';
+}
+function extraRow(d,exId){
+  const e=EXTRAS[exId]; if(!e) return "";
+  const sel=dayExtrasSel(d).includes(exId);
+  const c=extraCost(e);
+  const petTag=e.pet==="casa"?' <span class="rtag pet">🐾 en casa</span>':' <span class="rtag value">apto perros</span>';
+  const price=c?('+ '+c+' € · '+e.pp+' €/pers.'):'Gratis';
+  return '<div class="ropt'+(sel?' sel':'')+'">'+
+    '<div class="ropt-main"><div class="ropt-n">'+e.name+petTag+'</div>'+
+      '<div class="ropt-meta">'+price+'</div>'+
+      '<div class="ropt-note">'+e.desc+'</div></div>'+
+    '<div class="ropt-act"><button class="btn tiny'+(sel?' sea':'')+'" onclick="selectExtra(\''+d.id+'\',\''+exId+'\')">'+(sel?'✓ Añadida':'Añadir')+'</button></div>'+
+  '</div>';
+}
+// Panel reutilizable: actividades extra + restaurantes/cena + bares de un día (Opciones y Mi Calendario)
+function activityConfig(d){
+  const placeNames=(d.places||[]).map(z=>PLACE[z]).join(" · ");
+  const extrasList=(d.extras||[]).map(id=>extraRow(d,id)).join("");
+  const restList=REST.filter(r=>(d.places||[]).includes(r.zk)).map(r=>restRow(d,r)).join("");
+  const isDinner=dayDinnerOut(d);
+  const verbo=isDinner?'cenar':'comer';
+  const slot=isDinner?'Cena':'Comida';
+  const chosen = chosenRest[d.id]
+      ? slot+': <b>'+restById(chosenRest[d.id]).n+'</b> ✓ <span style="color:#8a917f">(~'+restPP(restById(chosenRest[d.id]))+' €/pers.)</span>'
+      : (mealsOutCount(d) ? ('Elige dónde '+verbo+' para cerrar el plan del día') : (slot+' prevista <b>en casa</b> · elige un sitio si preferís salir'));
+  const restHeader = mealsOutCount(d) ? ('Dónde '+verbo+' en '+placeNames) : (slot+' en casa · opciones en '+placeNames);
+  const bars=barsFor(d);
+  const barsHtml = bars.length ? ('<div class="bars"><h4>Bares típicos en '+placeNames+'</h4>'+
+      bars.map(b=>'<div class="bar-item"><div><div class="bar-n">'+b.n+'</div><div class="bar-meta">★ '+b.r+' · '+b.rc.toLocaleString("es-ES")+' reseñas'+(b.zone?(' · '+b.zone):'')+'</div><div class="bar-note">'+b.note+'</div></div>'+
+        '<a class="btn ghost tiny" target="_blank" rel="noopener" href="'+barQuery(b)+'">↗ Maps</a></div>').join("")+'</div>') : '';
+  let html='';
+  if(extrasList) html+='<h4>Actividades del día (opcionales)</h4><div class="rlist">'+extrasList+'</div>';
+  html+='<h4 style="margin-top:14px">'+restHeader+'</h4>'+
+        '<div class="chosen">'+chosen+'</div>'+
+        '<div class="rlist">'+(restList||'<div class="empty">—</div>')+'</div>'+
+        barsHtml;
+  return html;
+}
+function dayCard(d, dayNum){
+  if(d.road){
+    return '<div class="day" data-day="'+d.id+'">'+
+      '<div class="day-head" onclick="this.parentElement.classList.toggle(\'open\')">'+ dayNumHTML(dayNum)+
+        '<div class="day-body"><div class="zone">'+d.zone+'</div><h3>'+d.title+'</h3><div class="day-desc">'+d.desc+'</div>'+
+          '<div class="badges">'+petBadge(d)+mealBadges(d)+'</div></div>'+
+        '<div class="day-right"><div class="cost">~'+(PERSONAS*PP_ROAD)+' €<span>Comida ruta</span></div><div class="chev">▾</div></div>'+
+      '</div>'+
+      '<div class="day-detail">'+mapRow(d,"Paradas: Bonete (Albacete) y Aranda de Duero (comida)")+'</div></div>';
+  }
+  const eq=EQUIP[d.id];
+  const outLbl = mealsOutCount(d) ? (mealOutLabel(d)+' fuera · '+PERSONAS+' × '+ppForDay(d)+' €') : 'comidas en casa';
+  return '<div class="day" data-day="'+d.id+'">'+
+    '<div class="day-head" onclick="this.parentElement.classList.toggle(\'open\')">'+ dayNumHTML(dayNum)+
+      '<div class="day-body"><div class="zone">'+d.zone+'</div><h3>'+d.title+'</h3><div class="day-desc">'+d.desc+'</div>'+
+        '<div class="badges">'+petBadge(d)+mealBadges(d)+'</div></div>'+
+      '<div class="day-right"><div class="cost">'+dayTotal(d)+' €<span>Estim. día</span></div><div class="chev">▾</div></div>'+
+    '</div>'+
+    '<div class="day-detail">'+
+      '<div class="why"><span class="why-l">Por qué este día</span>'+d.why+'</div>'+
+      (d.plan?('<div class="plan"><span class="plan-l">El plan, paso a paso</span>'+d.plan.map(s=>'<div class="plan-step"><span class="ps-t">'+s.t+'</span><span class="ps-d">'+s.d+'</span></div>').join('')+'</div>'):'')+
+      (eq?('<div class="equip"><span class="equip-tag">'+EQUIP_LABEL[eq.k]+'</span><span class="equip-d"><b>Equipamiento:</b> '+eq.d+'</span></div>'):'')+
+      '<div class="detail-grid">'+
+        '<div class="detail-col"><h4>Desglose del día</h4>'+
+          '<div class="kv"><span>Combustible · 2 coches · '+d.kmRT+' km i/v</span><b>'+dayFuel(d)+' €</b></div>'+
+          '<div class="kv"><span>Entradas (actividades elegidas)</span><b>'+dayEntrada(d)+' €</b></div>'+
+          '<div class="kv"><span>Parking</span><b>'+dayParking(d)+' €</b></div>'+
+          '<div class="kv"><span>Restaurante ('+outLbl+')</span><b>'+dayLunchCost(d)+' €</b></div>'+
+          '<div class="kv" style="border:none;padding-top:8px"><span style="font-weight:700">Total día</span><b style="color:var(--pine);font-size:16px">'+dayTotal(d)+' €</b></div>'+
+        '</div>'+
+        '<div class="detail-col">'+activityConfig(d)+'</div>'+
+      '</div>'+ mapRow(d) +'</div></div>';
+}
+
+function renderOption(key){
+  const o=OPTIONS[key];
+  // guardar qué días están abiertos para no perder el estado al recalcular
+  const openSet=new Set([...document.querySelectorAll('#v-'+key+' .day.open')].map(el=>el.dataset.day));
+  const allDays=[{...TRAVEL_OUT,day:9},...o.days,{...TRAVEL_BACK,day:16}];
+  let cFuera=0,cCasa=0,ceFuera=0,ceCasa=0,kmExc=0,entSum=0,parkSum=0,lunchSum=0;
+  o.days.forEach(d=>{ if(d.meal==="fuera")cFuera++; else cCasa++; if(d.dinner==="fuera")ceFuera++; else ceCasa++; kmExc+=d.kmRT; entSum+=dayEntrada(d); parkSum+=dayParking(d); lunchSum+=dayLunchCost(d);});
+  cFuera+=2; ceCasa+=1; // comidas de ruta (ida/vuelta) y cena del día de llegada en casa
+  const fuelExc=Math.round(kmExc*perKm());
+  const totalSemana = fuelExc + entSum + parkSum + lunchSum + 2*PERSONAS*PP_ROAD;
+  let html='<div class="optbanner '+o.cls+'">'+
+    '<svg class="topo" viewBox="0 0 1200 200" preserveAspectRatio="none"><g fill="none" stroke="#fff" stroke-width="1.2"><path d="M0,40 C300,10 500,90 800,50 C1000,20 1100,80 1200,55"/><path d="M0,95 C300,65 520,140 820,100 C1020,70 1120,130 1200,108"/><path d="M0,150 C320,120 520,190 820,150 C1020,120 1120,185 1200,160"/></g></svg>'+
+    '<div class="rel"><div class="eyebrow" style="color:rgba(255,255,255,.8)">Opción '+key+'</div>'+
+    '<h2>'+o.name+'</h2><p>'+o.blurb+'</p>'+
+    '<div class="opt-meta">'+
+      '<div><span>Desayunos casa</span><b>7</b></div>'+
+      '<div><span>Comidas casa / fuera</span><b>'+cCasa+' / '+cFuera+'</b></div>'+
+      '<div><span>Cenas casa / fuera</span><b>'+ceCasa+' / '+ceFuera+'</b></div>'+
+      '<div><span>Km excursiones</span><b>'+kmExc+'</b></div>'+
+      '<div><span>Estim. semana*</span><b>'+totalSemana+' €</b></div>'+
+    '</div></div></div>';
+  html+= allDays.map(d=>dayCard(d,d.day)).join("");
+  html+='<div class="note">* Estimación de la semana <b>sin gastos comunes</b> (incluye combustible de excursiones, entradas de las actividades marcadas, parking y comidas fuera). Añade o quita actividades arriba y el total cambia. El total con alojamiento y comunes está en <b>Mi calendario</b> y en <b>Gastos comunes</b>.</div>';
+  document.getElementById("v-"+key).innerHTML=html;
+  // restaurar días abiertos
+  openSet.forEach(id=>{const el=document.querySelector('#v-'+key+' .day[data-day="'+id+'"]'); if(el)el.classList.add('open');});
+}
+function optionOf(actId){ if(actId[0]==='a')return 'A'; if(actId[0]==='b')return 'B'; if(actId[0]==='c')return 'C'; if(actId[0]==='d')return 'D'; return null; }
+function refreshCurrentView(){
+  if(['A','B','C','D'].includes(currentView)) renderOption(currentView);
+  else if(currentView==='builder') renderBuilder();
+}
+
+function toggleMap(btn){
+  const holder=btn.closest(".maprow").querySelector(".mapholder");
+  if(holder.dataset.on==="1"){ holder.innerHTML=""; holder.dataset.on="0"; btn.textContent="🗺️ Ver mapa de la ruta"; return;}
+  const o=btn.dataset.o, dd=btn.dataset.d, v=btn.dataset.v;
+  holder.innerHTML='<iframe class="mapframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="'+embedSrc(o,dd,v)+'"></iframe>';
+  holder.dataset.on="1"; btn.textContent="🗺️ Ocultar mapa";
+}
+function selectRest(dayId, restId){
+  chosenRest[dayId] = (chosenRest[dayId]===restId) ? null : restId;
+  refreshCurrentView();
+}
+function selectExtra(dayId, exId){
+  const cur = chosenExtras[dayId] ? chosenExtras[dayId].slice() : [];
+  const i=cur.indexOf(exId);
+  if(i>=0) cur.splice(i,1); else cur.push(exId);
+  chosenExtras[dayId]=cur;
+  refreshCurrentView();
+}
+
+/* ============ GASTOS COMUNES ============ */
+const ALOJAMIENTO = 1550;
+function fuelTripCost(){ const rt=fuel.km*2; return Math.round(rt*(fuel.c308/100*fuel.pd))+Math.round(rt*(fuel.c3008/100*fuel.pg)); }
+function commonItems(){ return [
+  ["Alojamiento · casa en Vargas (7 noches)",ALOJAMIENTO],
+  ["Combustible viaje Petrer ↔ Vargas (2 coches)",fuelTripCost()],
+  ["Peajes (ruta por autovías gratuitas)",0],
+  ["Compra inicial supermercado (5 pax)",200],
+  ["Reposiciones durante la semana",100],
+  ["Comida y arena de las mascotas",30],
+  ["Comidas de ruta ida + vuelta (5 pax)",2*PERSONAS*PP_ROAD],
+  ["Bebidas, hielo y varios",40],
+];}
+function commonTotal(){ return commonItems().reduce((a,b)=>a+b[1],0); }
+function eur(n){ return Math.round(n).toLocaleString("es-ES")+" €"; }
+function renderCommon(){
+  const km=fuel.km, rt=km*2;
+  const c308=Math.round(rt*(fuel.c308/100*fuel.pd));
+  const c3008=Math.round(rt*(fuel.c3008/100*fuel.pg));
+  document.getElementById("fuel-table").innerHTML=
+    '<tr><th>Coche</th><th class="num">Consumo</th><th class="num">Litros i/v</th><th class="num">Coste i/v</th></tr>'+
+    '<tr><td>Peugeot 308 · diésel</td><td class="num">'+fuel.c308+' L</td><td class="num">'+(rt*fuel.c308/100).toFixed(0)+' L</td><td class="num">'+c308+' €</td></tr>'+
+    '<tr><td>Peugeot 3008 · gasolina</td><td class="num">'+fuel.c3008+' L</td><td class="num">'+(rt*fuel.c3008/100).toFixed(0)+' L</td><td class="num">'+c3008+' €</td></tr>'+
+    '<tr class="total"><td>Total ida + vuelta · '+rt+' km</td><td class="num"></td><td class="num"></td><td class="num">'+(c308+c3008)+' €</td></tr>';
+
+  const fuelTrip=c308+c3008;
+  const common=commonItems();
+  let sum=commonTotal();
+  const perPerson=Math.round(sum/PERSONAS);
+  document.getElementById("common-table").innerHTML=
+    '<tr><th>Concepto</th><th class="num">Estimación</th></tr>'+
+    common.map(c=>'<tr><td>'+c[0]+'</td><td class="num">'+eur(c[1])+'</td></tr>').join("")+
+    '<tr class="total"><td>Total gastos comunes</td><td class="num">'+eur(sum)+'</td></tr>'+
+    '<tr><td style="color:#8a917f;border:none;padding-top:10px">Por persona (5)</td><td class="num" style="border:none;padding-top:10px;color:#1F4D3A;font-size:15px">'+eur(perPerson)+'</td></tr>';
+
+  // stops
+  document.getElementById("stops-table").innerHTML=
+    '<tr><th>Hora aprox.</th><th>Parada</th><th>Para qué</th></tr>'+
+    '<tr><td>07:00</td><td>Salida de Petrer</td><td>Desayuno ligero en casa</td></tr>'+
+    '<tr><td>08:30</td><td>Bonete / Albacete (~1 h 30)</td><td>Café y paseo de perros</td></tr>'+
+    '<tr><td>10:45</td><td>Zona Tarancón / sur de Madrid</td><td>Repostaje y baño</td></tr>'+
+    '<tr><td>12:45</td><td>Aranda de Duero (~5 h)</td><td>Comida + paseo perros (45 min)</td></tr>'+
+    '<tr><td>15:00</td><td>Área cerca de Burgos</td><td>Última parada de perros</td></tr>'+
+    '<tr><td>16:15</td><td>Llegada a Vargas</td><td>Descarga y primera cena en casa</td></tr>';
+
+  // hero fuel
+  document.querySelector("#hero-fuel b").textContent="~"+(c308+c3008)+" €";
+}
+
+/* ============ RESTAURANTES ============ */
+let rfilter="all";
+function renderRest(){
+  const grid=document.getElementById("rgrid");
+  const zones=[...new Set(REST.map(r=>r.z.split(" (")[0].split(" · ")[0]))];
+  const list=REST.filter(r=>{
+    if(rfilter==="all")return true;
+    if(rfilter==="value")return r.tags.includes("value")||r.tags.includes("top");
+    if(rfilter==="extra")return r.tags.includes("extra");
+    if(rfilter==="pet")return r.pet;
+    return r.z.startsWith(rfilter);
+  });
+  grid.innerHTML=list.map(r=>{
+    const tagmap={top:'<span class="rtag top">Recomendado</span>',value:'<span class="rtag value">Buen precio</span>',pet:'<span class="rtag pet">🐾 Pet-friendly</span>',extra:'<span class="rtag extra">Extra premium</span>'};
+    const tags=r.tags.map(t=>tagmap[t]||"").join("")+(r.pet&&!r.tags.includes("pet")?'<span class="rtag pet">🐾</span>':"");
+    return '<div class="rcard'+(r.tags.includes("extra")?' extra':'')+'">'+
+      '<div class="rtop"><div><h4>'+r.n+'</h4><div class="rzone">'+r.z+'</div></div>'+
+      '<div class="rrate"><div class="rs">★ '+r.r+'</div><div class="rc">'+r.rc.toLocaleString("es-ES")+' reseñas</div><div class="rprice">'+r.p+'</div></div></div>'+
+      '<div class="rnote">'+r.note+'</div>'+
+      '<div class="rtags">'+tags+'</div>'+
+      '<a class="btn ghost" style="align-self:flex-start" target="_blank" rel="noopener" href="'+restQuery(r)+'">↗ Ver en Google Maps</a>'+
+    '</div>';
+  }).join("");
+  // filtros
+  const fwrap=document.getElementById("rfilters");
+  const base=[["all","Todos"],["value","Buen precio"],["extra","Extra premium"],["pet","Pet-friendly"]];
+  const zoneFilters=["Puente Viesgo","Santander","Santillana del Mar","Comillas","San Vicente de la Barquera","Potes / Liébana","Liérganes","Santoña","Valle de Ruesga"];
+  fwrap.innerHTML=base.map(b=>'<button class="chip'+(rfilter===b[0]?' active':'')+'" onclick="setRFilter(\''+b[0]+'\')">'+b[1]+'</button>').join("")+
+    zoneFilters.map(z=>'<button class="chip'+(rfilter===z?' active':'')+'" onclick="setRFilter(\''+z+'\')">'+z+'</button>').join("");
+}
+function setRFilter(f){rfilter=f;renderRest();}
+
+/* ============ BUILDER ============ */
+const BUILD_DAYS=[9,10,11,12,13,14,15,16];
+let curDay=10;
+let plan={9:["ida"],10:[],11:[],12:[],13:[],14:[],15:[],16:["vuelta"]};
+const ALL_ACTS={};
+[...A,...B,...C,...D].forEach(a=>ALL_ACTS[a.id]=a);
+ALL_ACTS["ida"]=TRAVEL_OUT; ALL_ACTS["vuelta"]=TRAVEL_BACK;
+
+function loadOpt(k){
+  const o=OPTIONS[k];
+  for(let d=10;d<=15;d++)plan[d]=[];
+  o.days.forEach(a=>{plan[a.day]=[a.id];});
+  renderBuilder();
+}
+function clearBuilder(){for(let d=10;d<=15;d++)plan[d]=[];renderBuilder();}
+function setDay(d){if(d===9||d===16)return;curDay=d;renderBuilder();}
+function addAct(id){
+  if(plan[curDay].includes(id))return;
+  plan[curDay].push(id);renderBuilder();
+}
+function removeAct(d,id){plan[d]=plan[d].filter(x=>x!==id);renderBuilder();}
+
+let openCfg=new Set();
+function cfgKey(d,id){return d+'|'+id;}
+function toggleCfg(d,id){const k=cfgKey(d,id); if(openCfg.has(k))openCfg.delete(k); else openCfg.add(k); renderBuilder();}
+function builderTotals(){
+  let totFuel=0,totEnt=0,totPark=0,totLunch=0,cFuera=0,cCasa=0,ceFuera=0,ceCasa=0;
+  BUILD_DAYS.forEach(d=>plan[d].forEach(id=>{const a=ALL_ACTS[id];
+    totFuel+=dayFuel(a);totEnt+=dayEntrada(a);totPark+=dayParking(a);totLunch+=dayLunchCost(a);
+    if(a.road){cFuera++;ceCasa+=(a.id==="ida"?1:0);}
+    else { if(a.meal==="fuera")cFuera++;else cCasa++; if(a.dinner==="fuera")ceFuera++;else ceCasa++; }
+  }));
+  const totWeek=Math.round(totFuel+totEnt+totPark+totLunch);
+  const grand=Math.round(totWeek + commonTotal());
+  return {totFuel:Math.round(totFuel),totEnt,totPark,totLunch,cFuera,cCasa,ceFuera,ceCasa,totWeek,grand,perPerson:Math.round(grand/PERSONAS)};
+}
+function renderBuilder(){
+  document.getElementById("daysel").innerHTML=BUILD_DAYS.map(d=>{
+    const locked=(d===9||d===16);
+    return '<button class="dbtn'+(d===curDay?' active':'')+(locked?' locked':'')+'" onclick="setDay('+d+')">'+d+' '+WD[d]+(locked?' 🔒':'')+'</button>';
+  }).join("");
+  document.getElementById("dayboxes").innerHTML=BUILD_DAYS.map(d=>{
+    const items=plan[d].map(id=>{const a=ALL_ACTS[id];
+      const isTravel=(d===9||d===16);
+      const cost=isTravel?(PERSONAS*PP_ROAD):dayTotal(a);
+      const k=cfgKey(d,id), open=openCfg.has(k);
+      let h='<div class="aitem">'+
+        '<div class="aitem-row"><span>'+a.title+' <span style="color:#8a917f">· '+cost+' €</span></span>'+
+          '<span class="aitem-btns">'+
+          (isTravel?'':'<button class="cfgbtn" onclick="toggleCfg('+d+',\''+id+'\')">'+(open?'▲':'⚙ configurar')+'</button>')+
+          (isTravel?'':'<button class="x" onclick="removeAct('+d+',\''+id+'\')">×</button>')+
+          '</span></div>';
+      if(open && !isTravel) h+='<div class="aitem-cfg">'+activityConfig(a)+'</div>';
+      return h+'</div>';
+    }).join("");
+    const cur=(d===curDay && d!==9 && d!==16)?' cur':'';
+    return '<div class="daybox'+cur+'"><h4><span>'+d+' agosto · '+WD[d]+'</span><span style="color:#8a917f">'+(d===9||d===16?'ruta':plan[d].length+' act.')+'</span></h4>'+
+      '<div class="assigned">'+(items||'<div class="empty">Sin actividades — selecciona este día y añádelas desde la columna de opciones.</div>')+'</div></div>';
+  }).join("");
+  let pal='';
+  ['A','B','C','D'].forEach(k=>{
+    pal+='<h4>Opción '+k+'</h4>';
+    OPTIONS[k].days.forEach(a=>{
+      const used=plan[curDay].includes(a.id);
+      const mealIcon = a.dinner==="fuera" ? '🌙 cena fuera' : (a.meal==="fuera"?'🍽️ comida fuera':'🏠 come en casa');
+      pal+='<button class="pchip" onclick="addAct(\''+a.id+'\')" '+(used?'style="opacity:.45"':'')+'>'+
+        '<div class="pn">'+a.title+(used?' ✓':'')+'</div>'+
+        '<div class="pmeta"><span>'+mealIcon+'</span><span>'+(dayPet(a)==="casa"?'🐾 casa':'🐾 ok')+'</span><span>'+a.kmRT+' km</span><span>'+dayTotal(a)+' €</span></div>'+
+      '</button>';
+    });
+  });
+  const cd=(curDay===9||curDay===16)?'(día de ruta)':'al día '+curDay;
+  document.getElementById("palette").innerHTML='<h4 style="color:var(--ink);font-size:14px;margin-top:0">Añadir '+cd+'</h4>'+
+    '<div class="palhint">Añade una actividad y pulsa <b>⚙ configurar</b> en el día para elegir sus actividades extra y el restaurante.</div>'+pal;
+  const t=builderTotals();
+  document.getElementById("summary").innerHTML=
+    '<div class="sb-stat"><span class="l">Desayunos casa</span><span class="v">7</span></div>'+
+    '<div class="sb-stat"><span class="l">Comidas casa/fuera</span><span class="v">'+t.cCasa+'/'+t.cFuera+'</span></div>'+
+    '<div class="sb-stat"><span class="l">Cenas casa/fuera</span><span class="v">'+t.ceCasa+'/'+t.ceFuera+'</span></div>'+
+    '<div class="sb-sep"></div>'+
+    '<div class="sb-stat"><span class="l">Combustible</span><span class="v">'+eur(t.totFuel)+'</span></div>'+
+    '<div class="sb-stat"><span class="l">Entradas</span><span class="v">'+eur(t.totEnt)+'</span></div>'+
+    '<div class="sb-stat"><span class="l">Parking</span><span class="v">'+eur(t.totPark)+'</span></div>'+
+    '<div class="sb-stat"><span class="l">Restaurantes</span><span class="v">'+eur(t.totLunch)+'</span></div>'+
+    '<div class="sb-total"><div><span class="l">Total viaje (con alojamiento y comunes)</span><br><span class="v">~'+eur(t.grand)+'</span></div>'+
+      '<span class="pp">≈ '+eur(t.perPerson)+'<br>por persona</span></div>';
+}
+
+/* ============ EXPORTAR PDF ============ */
+function buildPrintArea(){
+  const t=builderTotals();
+  let rows='';
+  BUILD_DAYS.forEach(d=>{
+    const acts=plan[d];
+    let body='';
+    if(!acts.length){ body='<div class="pmetaline">Día libre / sin actividades asignadas.</div>'; }
+    acts.forEach(id=>{
+      const a=ALL_ACTS[id];
+      const rp=routeParts(a);
+      const cost=a.road?(PERSONAS*PP_ROAD):dayTotal(a);
+      const meal = a.road ? 'Comida de ruta'
+        : (mealsOutCount(a) ? (mealOutLabel(a).charAt(0).toUpperCase()+mealOutLabel(a).slice(1)+' fuera') : 'Comidas en casa');
+      const chosen = chosenRest[id] ? (' · '+restById(chosenRest[id]).n+' (~'+restPP(restById(chosenRest[id]))+' €/pers.)') : '';
+      const pet = a.road ? '🐾 mascotas ok' : (a.dinner==='fuera'?'🐾 perros en casa para la cena':(dayPet(a)==='casa'?'🐾 perros en casa':'🐾 mascotas ok'));
+      const exSel = a.road?[]:dayExtrasSel(a);
+      const exLine = exSel.length ? '<div class="pmetaline">Actividades: '+exSel.map(x=>EXTRAS[x].name+(extraCost(EXTRAS[x])?' ('+extraCost(EXTRAS[x])+' €)':'')).join(' · ')+'</div>' : '';
+      const planLine = (!a.road && a.plan) ? '<div class="pplan">'+a.plan.map(s=>'<div><b>'+s.t+':</b> '+s.d+'</div>').join('')+'</div>' : '';
+      const costLine = a.road?'' : '<div class="pmetaline">Coste: combustible '+dayFuel(a)+' € · entradas '+dayEntrada(a)+' € · parking '+dayParking(a)+' € · restaurante '+dayLunchCost(a)+' €</div>';
+      body+='<div style="margin-bottom:7px">'+
+        '<span class="pcost">'+cost+' €</span>'+
+        '<b>'+a.title+'</b><div class="pmetaline">'+a.zone+'</div>'+
+        '<div class="pmetaline">'+meal+chosen+' · '+pet+'</div>'+
+        exLine+planLine+costLine+
+        '<div class="pmetaline">🗺️ '+routeLabel(a)+': <a href="'+dirLink(rp.o,rp.dest,rp.via)+'">'+dirLink(rp.o,rp.dest,rp.via)+'</a></div>'+
+        '</div>';
+    });
+    rows+='<div class="pday"><h3>'+d+' agosto · '+WD[d]+'</h3>'+body+'</div>';
+  });
+  let common=commonItems().map(c=>'<tr><td>'+c[0]+'</td><td class="n">'+eur(c[1])+'</td></tr>').join("");
+  const html=
+    '<h1>Ruta Cantabria · 9–16 agosto 2026</h1>'+
+    '<div class="psub">Base en Vargas (Puente Viesgo) · 5 personas · 2 mascotas · 2 coches</div>'+
+    '<table><tr><th>Resumen</th><th class="n">Valor</th></tr>'+
+      '<tr><td>Desayunos en casa</td><td class="n">7</td></tr>'+
+      '<tr><td>Comidas en casa / fuera</td><td class="n">'+t.cCasa+' / '+t.cFuera+'</td></tr>'+
+      '<tr><td>Cenas en casa / fuera</td><td class="n">'+t.ceCasa+' / '+t.ceFuera+'</td></tr>'+
+      '<tr><td>Combustible excursiones</td><td class="n">'+eur(t.totFuel)+'</td></tr>'+
+      '<tr><td>Entradas (actividades)</td><td class="n">'+eur(t.totEnt)+'</td></tr>'+
+      '<tr><td>Parking</td><td class="n">'+eur(t.totPark)+'</td></tr>'+
+      '<tr><td>Restaurantes (comidas/cenas fuera)</td><td class="n">'+eur(t.totLunch)+'</td></tr>'+
+    '</table>'+
+    '<div class="psec">Itinerario</div>'+rows+
+    '<div class="psec">Gastos comunes</div>'+
+    '<table>'+common+
+      '<tr class="ptot"><td>Total del viaje</td><td class="n">'+eur(t.grand)+'</td></tr>'+
+      '<tr class="ptot"><td>Por persona (5)</td><td class="n">'+eur(t.perPerson)+'</td></tr>'+
+    '</table>'+
+    '<div class="psub" style="margin-top:14px">Precios y valoraciones orientativos (tarifa adulto, agosto); confirmar al reservar. Datos de locales vía Google.</div>';
+  document.getElementById("print-area").innerHTML=html;
+}
+function exportPDF(){ buildPrintArea(); window.print(); }
+
+/* ============ TABS ============ */
+const TABS=[["resumen","Resumen"],["A","Opción A"],["B","Opción B"],["C","Opción C"],["D","Opción D"],["builder","Mi calendario"],["rest","Restaurantes"],["comunes","Gastos comunes"]];
+function buildTabs(){
+  document.getElementById("tabs").innerHTML=TABS.map((t,i)=>'<button class="tab'+(i===0?' active':'')+'" data-v="'+t[0]+'" onclick="showTab(\''+t[0]+'\')">'+t[1]+'</button>').join("");
+}
+function showTab(v){
+  currentView=v;
+  document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.v===v));
+  document.querySelectorAll(".view").forEach(s=>s.classList.toggle("active",s.id==="v-"+v));
+  if(['A','B','C','D'].includes(v)) renderOption(v);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+/* ============ INPUTS ============ */
+function rerenderAll(){renderOption("A");renderOption("B");renderOption("C");renderOption("D");renderCommon();renderBuilder();}
+["i-pd","i-pg","i-c308","i-c3008","i-km"].forEach(id=>{
+  document.getElementById(id).addEventListener("input",e=>{
+    const v=parseFloat(e.target.value)||0;
+    if(id==="i-pd")fuel.pd=v; if(id==="i-pg")fuel.pg=v;
+    if(id==="i-c308")fuel.c308=v; if(id==="i-c3008")fuel.c3008=v; if(id==="i-km")fuel.km=v;
+    rerenderAll();
+  });
+});
+
+/* INIT */
+initExtras();
+buildTabs();
+renderOption("A");renderOption("B");renderOption("C");renderOption("D");
+renderCommon();renderRest();
+loadOpt("A"); // precarga el builder con la opción A
+
+/* PWA: registra el service worker para que la app funcione sin conexión */
+if('serviceWorker' in navigator){
+  window.addEventListener('load',function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
+}
+</script>
+</body>
+</html>
