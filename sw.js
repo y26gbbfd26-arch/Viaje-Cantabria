@@ -1,10 +1,12 @@
-/* Service worker sencillo: cachea la app para poder abrirla sin conexión.
+/* Service worker: cachea la app (PC y móvil) para poder abrirla sin conexión.
    Sube la versión (CACHE) cuando publiques cambios para forzar la actualización. */
-const CACHE = 'ruta-cantabria-v1';
+const CACHE = 'ruta-cantabria-v2';
 const ASSETS = [
   './',
   './index.html',
+  './movil.html',
   './manifest.json',
+  './manifest-movil.json',
   './icon.svg',
   './icon-192.png',
   './icon-512.png'
@@ -24,7 +26,6 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
-  // La app (misma web): primero red y, si falla, caché. Mapas y fuentes externas: directo a red.
   const sameOrigin = new URL(req.url).origin === self.location.origin;
   if (!sameOrigin) return;
   e.respondWith(
